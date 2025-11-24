@@ -1,0 +1,74 @@
+[
+    {
+        "id": "politica-pagamento-completa",
+        "text": "Política de Pagamento: O Curadobia aceita cartões de crédito (Visa, MasterCard, Elo, American Express), boleto bancário e PIX. Suas compras podem ser parceladas em até 4x com parcela mínima de R$50,00. Para garantir a segurança, possuímos sistema que criptografa todos os dados (tecnologia SSL). Todas as informações são codificadas e não podem ser lidas por terceiros.",
+        "metadata": {
+            "source": "politicas_oficiais",
+            "doc_type": "payment_policy",
+            "language": "pt-BR"
+        }
+    },
+    {
+        "id": "politica-envio-completa",
+        "text": "Política de Envio: Os envios são realizados pelas Marcas Parceiras em até 5 dias corridos. O código de rastreio fica disponível em até 24h após o envio. O prazo de entrega varia conforme localidade e tipo de frete, contado após confirmação do pagamento. Quando um pedido contém produtos de marcas diferentes, os itens podem ser entregues separadamente. Contato: WhatsApp (11) 97231-7025 ou sac.curadobia@gmail.com",
+        "metadata": {
+            "source": "politicas_oficiais",
+            "doc_type": "shipping_policy",
+            "language": "pt-BR"
+        }
+    },
+    {
+        "id": "politica-troca-devolucao-completa", 
+        "text": "Política de Troca e Devolução: O Curadobia aceita devoluções por arrependimento em até 7 dias corridos após recebimento. Para solicitar devolução, entre em contato pelo e-mail sac.curadobia@gmail.com - prazo de resposta até 2 dias úteis. A Marca Parceira responsável pelo produto irá fornecer orientações sobre o envio. O Curadobia acompanha todo o processo de devolução.",
+        "metadata": {
+            "source": "politicas_oficiais",
+            "doc_type": "exchange_policy",
+            "language": "pt-BR"
+        }
+    },
+    {
+        "id": "politica-privacidade-completa",
+        "text": "Política de Privacidade: O Curadobia (Roupa de Padoca LTDA, CNPJ 47.481.520/0001-27) protege a privacidade dos usuários. Coletamos informações pessoais como nome, endereço, e-mail, telefone durante cadastro. Dados de pagamento são processados por intermediários seguros. Implementamos medidas de segurança contra acesso não autorizado. Usuários têm direito de solicitar acesso, correção ou exclusão dos dados.",
+        "metadata": {
+            "source": "politicas_oficiais",
+            "doc_type": "privacy_policy",
+            "language": "pt-BR"
+        }
+    },
+    {
+        "id": "termos-uso-completos",
+        "text": "Termos de Uso: Estes termos regem o acesso ao marketplace Curadobia (Roupa de Padoca LTDA, CNPJ 47.481.520/0001-27). O Curadobia atua como intermediário entre marcas parceiras e consumidores. Usuários devem fornecer informações precisas no cadastro. Direito de arrependimento de 7 dias conforme Código de Defesa do Consumidor. Condições de devolução estabelecidas pelos Parceiros.",
+        "metadata": {
+            "source": "politicas_oficiais",
+            "doc_type": "terms_of_service",
+            "language": "pt-BR"
+        }
+    },
+    {
+        "id": "contato-oficial",
+        "text": "Contato Curadobia: Para dúvidas, suporte ou solicitações entre em contato pelo WhatsApp (11) 97231-7025 ou e-mail sac.curadobia@gmail.com. Para questões de privacidade: contato.curadobia@gmail.com. Estamos disponíveis para ajudar com pedidos, trocas, devoluções e suporte geral.",
+        "metadata": {
+            "source": "contato_oficial",
+            "doc_type": "contact_info",
+            "language": "pt-BR"
+        }
+    },
+    {
+        "id": "empresa-curadobia",
+        "text": "Sobre a Curadobia: Marketplace de moda feminina operado pela Roupa de Padoca LTDA (CNPJ 47.481.520/0001-27). Atua como intermediário permitindo que marcas parceiras ofereçam produtos de alta qualidade. Sede em São Paulo-SP. A empresa não é proprietária dos produtos, que são fornecidos pelos parceiros.",
+        "metadata": {
+            "source": "institucional",
+            "doc_type": "company_info",
+            "language": "pt-BR"
+        }
+    },
+    {
+        "id": "seguranca-pagamentos",
+        "text": "Segurança de Pagamentos: Utilizamos tecnologia SSL que criptografa todos os dados enviados. O endereço muda de 'http' para 'https' em ambiente seguro. Transações processadas por métodos seguros em conformidade com normas de segurança. Dados de cartão não são armazenados pela Curadobia.",
+        "metadata": {
+            "source": "politicas_oficiais",
+            "doc_type": "security_info",
+            "language": "pt-BR"
+        }
+    }
+]

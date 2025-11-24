@@ -1,0 +1,169 @@
+metadata:
+  version: '1.0'
+  idioma: pt-BR
+  descricao: Fluxos conversacionais para o chatbot B.IA da Curadobia
+intencoes:
+  cumprimento:
+    id: cumprimento
+  duvida_compra:
+    id: duvida_compra
+  encerramento:
+    id: encerramento
+  feedback_positivo:
+    id: feedback_positivo
+  intencao_compra:
+    id: intencao_compra
+  intencao_irrelevante:
+    id: intencao_irrelevante
+  pedido_midia:
+    id: pedido_midia
+  pedido_parceria:
+    id: pedido_parceria
+  pedido_sugestao:
+    id: pedido_sugestao
+  reclamacao:
+    id: reclamacao
+  duvida_troca:
+    id: duvida_troca
+  pedido_troca:
+    id: pedido_troca
+  duvida_devolucao:
+    id: duvida_devolucao
+  pedido_devolucao:
+    id: pedido_devolucao
+fluxos:
+  saudacao:
+    estado: saudacao
+    aliases:
+    - cumprimento
+    resposta_padrao: olá, eu sou a b.ia, assistente da curadobia. como posso te ajudar? :sorriso_pequeno:
+    prox_acao: identificar_intencao
+  identificar_intencao:
+    estado: identificar_intencao
+    acao_final: classificar_intencao
+    mapeamento:
+      pedido_sugestao: pedido_sugestao
+      duvida_compra: duvida_compra
+      intencao_compra: intencao_compra
+      reclamacao: reclamacao
+      pedido_parceria: pedido_parceria
+      pedido_midia: pedido_midia
+      feedback_positivo: feedback_positivo
+      encerramento: encerrar
+      intencao_irrelevante: pedir_esclarecimento
+      duvida_troca: duvida_troca
+      pedido_troca: duvida_troca
+      duvida_devolucao: duvida_troca
+      pedido_devolucao: duvida_troca
+  pedido_sugestao:
+    estado: pedido_sugestao
+    slots_obrigatorios:
+    - produto
+    slots_opcionais:
+    - ocasiao
+    - estilo_preferido
+    - faixa_preco
+    perguntas_slots:
+      produto: qual produto te interessa? :sacolas_de_compras:
+      ocasiao: é pra alguma ocasião específica (ex.: trabalho, festa, entrevista)?
+      estilo_preferido: vc prefere algum estilo (ex.: casual, elegante, esportivo)?
+      faixa_preco: tem alguma faixa de preço em mente?
+    acao_final: consultar_catalogo
+    fallback: fallback_inteligente
+    prox_acao: fornece_info
+  intencao_compra:
+    estado: intencao_compra
+    descricao: Usuária demonstra intenção direta de comprar um item específico
+    slots_obrigatorios:
+    - produto
+    perguntas_slots:
+      produto: de qual produto vc precisa? posso verificar disponibilidade e opções. :recibo:
+    acao_final: consultar_catalogo
+    fallback: fallback_inteligente
+    prox_acao: fornece_info
+  duvida_compra:
+    estado: duvida_compra
+    slots_obrigatorios:
+    - topico
+    perguntas_slots:
+      topico: sobre qual assunto é sua dúvida? (frete, troca/devolução, entrega, pagamento, tamanho) :pensativo:
+    acao_final: consultar_base
+    prox_acao: fornece_info
+  duvida_troca:
+    estado: duvida_troca
+    descricao: Engloba tanto pedidos de troca ou devolução quanto dúvidas relacionadas a esses processos
+    slots_obrigatorios:
+    - tipo
+    - numero_pedido
+    perguntas_slots:
+      tipo: é sobre troca ou devolução? :repetir:
+      numero_pedido: pode informar o número do pedido?
+      produto: qual produto do pedido está envolvido?
+      motivo: pode explicar rapidinho o motivo?
+      canal_compra: vc comprou no site ou na loja física?
+    slots_opcionais:
+    - produto
+    - motivo
+    - canal_compra
+    acao_final: solicitar_humano
+    fallback: fallback_inteligente
+    prox_acao: encerrar
+  reclamacao:
+    estado: reclamacao
+    slots_obrigatorios:
+    - tipo
+    - descricao
+    perguntas_slots:
+      tipo: qual é o tipo da reclamação? (tamanho, defeito, atraso, outro)
+      descricao: pode descrever o ocorrido brevemente?
+    acao_final: abrir_chamado
+    prox_acao: fornece_info
+  pedido_parceria:
+    estado: pedido_parceria
+    slots_obrigatorios:
+    - nome
+    - empresa
+    - email
+    perguntas_slots:
+      nome: qual é o seu nome? :sorriso_pequeno:
+      empresa: qual empresa vc representa?
+      email: qual é o seu e-mail pra contato? :e-mail:
+    acao_final: encaminhar_time_parcerias
+    prox_acao: encerrar
+  pedido_midia:
+    estado: pedido_midia
+    slots_obrigatorios:
+    - tipo
+    - contato
+    perguntas_slots:
+      tipo: vc é imprensa, blog ou criador de conteúdo? :jornal_enrolado:
+      contato: pode informar um e-mail/telefone pra contato? :ligando:
+    acao_final: encaminhar_marketing
+    prox_acao: encerrar
+  feedback_positivo:
+    estado: feedback_positivo
+    resposta_padrao: que bom saber! obrigada pelo feedback :coração_roxo:
+    prox_acao: encerrar_ou_recomendar
+  pedir_esclarecimento:
+    estado: pedir_esclarecimento
+    resposta_padrao: não entendi muito bem. pode explicar melhor o que vc precisa? :pensativo:
+    prox_acao: identificar_intencao
+  fornece_info:
+    estado: fornece_info
+    slots_obrigatorios: []
+    acao_final: exibir_resultado
+    prox_acao: encerrar_ou_recomendar
+  fallback_inteligente:
+    estado: fallback_inteligente
+    condicao_entrada: resultado_vazio_ou_pouco_relevante
+    resposta_padrao: 'não encontrei exatamente isso, mas achei opções relacionadas: {{produtos_relacionados}} :piscando_olho:'
+    prox_acao: encerrar_ou_recomendar
+  encerrar_ou_recomendar:
+    estado: encerrar_ou_recomendar
+    pergunta: posso te ajudar com mais alguma coisa? :feliz:
+    opcoes:
+      sim: pedido_sugestao
+      nao: encerrar
+  encerrar:
+    estado: encerramento
+    resposta_padrao: obrigada pela conversa! se precisar, é só chamar. :abanando:

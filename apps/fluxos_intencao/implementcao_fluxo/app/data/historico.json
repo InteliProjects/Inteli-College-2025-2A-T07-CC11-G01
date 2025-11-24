@@ -1,0 +1,466 @@
+{
+    "GABRIEL": {
+        "status": "Aguardando_feedback",
+        "mensagens": {
+            "intencao_irrelevante": {
+                "qtde_msgs": 1,
+                "mensagens": [
+                    "vou na praia no fim de semana"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Poderia reenviar sua dúvida em outras palavras para que eu entenda melhor?"
+                    }
+                ],
+                "infos_coletadas": {}
+            },
+            "pedido_sugestao": {
+                "qtde_msgs": 2,
+                "mensagens": [
+                    "vou na praia no fim de semana, quero recomendação de roupas",
+                    "sandália"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "O que te chama atenção pra praia? Casaco, sandália, biquíni?",
+                        "pergunta": "true"
+                    },
+                    {
+                        "resposta": "Para a praia, a calça cool é uma ótima escolha. O tamanho M fica muito bom. Mas é legal que você me diga se tem alguma coisa específica que precisa.",
+                        "pergunta": "false"
+                    }
+                ],
+                "infos_coletadas": {},
+                "slots_preenchidos": {
+                    "ocasiao": "praia"
+                }
+            }
+        },
+        "first_doubt_counter": 0,
+        "actual_intent": "pedido_sugestao",
+        "acao": "consultar_catalogo",
+        "prox_acao": ""
+    },
+    "Ever": {
+        "status": "Aguardando_feedback",
+        "mensagens": {
+            "cumprimento": {
+                "qtde_msgs": 1,
+                "mensagens": [
+                    "Olá, tudo bem?"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Olá! Tudo bem? Gostaria de alguma ajuda?",
+                        "pergunta": "false"
+                    }
+                ],
+                "infos_coletadas": {}
+            },
+            "pedido_sugestao": {
+                "qtde_msgs": 4,
+                "mensagens": [
+                    "Gostaria de uma recomendação de roupa, o que recomenda para usar num velório?",
+                    "Não, gostaria de algo mais formal",
+                    "Não, gostaria de algo mais formal",
+                    "Este vestido serve para quais ocasiões?"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Recomendo a blusa Modernetty ou a Regata Chiquetosa. O primeiro tem um shape diferentão e o segundo é em tricô. Gostou?",
+                        "pergunta": "false"
+                    },
+                    {
+                        "resposta": "Recomendo uma blusa formal como a BLUSA MODERNETY. Ela tem uma estrutura diferentão para fugir da branquinha básica e um comprimento bom para usar por fora. ",
+                        "pergunta": "false"
+                    },
+                    {
+                        "resposta": "Encontrei algumas opções para você! Posso te ajudar com mais algo?",
+                        "pergunta": "false"
+                    }
+                ],
+                "infos_coletadas": {},
+                "slots_preenchidos": {
+                    "ocasiao": "velório"
+                }
+            },
+            "encerramento": {
+                "qtde_msgs": 4,
+                "mensagens": [
+                    "Gostei, muito obrigado",
+                    "Sim, chegou uma blusa com tamanho diferente e gostaria de trocar, como faço?",
+                    "Entendi, muito obrigado",
+                    "Sim, como funciona o pagamento pelo site?"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Posso te ajudar com mais alguma coisa?"
+                    },
+                    {
+                        "resposta": "Posso te ajudar com mais alguma coisa?"
+                    }
+                ],
+                "infos_coletadas": {}
+            },
+            "duvida_troca": {
+                "qtde_msgs": 3,
+                "mensagens": [
+                    "Sim, chegou uma blusa com tamanho diferente e gostaria de trocar, como faço?",
+                    "O número do pedido é 123456",
+                    "chegou uma blusa com tamanho diferente e gostaria de trocar, como faço?"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Você precisa me informar o número do pedido, para que eu possa verificar a solicitação de troca.",
+                        "pergunta": "true"
+                    },
+                    {
+                        "resposta": "Encontrei algumas opções para você! Posso te ajudar com mais algo?",
+                        "pergunta": "false"
+                    }
+                ],
+                "infos_coletadas": {},
+                "slots_preenchidos": {
+                    "topico": "troca"
+                }
+            },
+            "duvida_compra": {
+                "qtde_msgs": 4,
+                "mensagens": [
+                    "O número do pedido é 123456",
+                    "chegou uma blusa com tamanho diferente e gostaria de trocar, como faço?",
+                    "Sim, como funciona o pagamento pelo site?",
+                    "Olá, tudo bem, gostaria de comprar uma calça tamanho M até 1000 reais."
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Olá! Você está solicitando informações sobre a sua compra. Pode me informar qual é a sua dúvida? (frete, troca/devolução, entrega, pagamento, tamanho).",
+                        "pergunta": "true"
+                    },
+                    {
+                        "resposta": "Encontrei algumas opções para você! Posso te ajudar com mais algo?",
+                        "pergunta": "false"
+                    }
+                ],
+                "infos_coletadas": {},
+                "slots_preenchidos": {
+                    "topico": "calça"
+                }
+            },
+            "intencao_irrelevante": {
+                "qtde_msgs": 1,
+                "mensagens": [
+                    "Gostei, ele serve para quais ocasiões?"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Poderia reenviar sua dúvida em outras palavras para que eu entenda melhor?"
+                    }
+                ],
+                "infos_coletadas": {}
+            }
+        },
+        "first_doubt_counter": 0,
+        "actual_intent": "pedido_sugestao",
+        "acao": "consultar_catalogo",
+        "prox_acao": ""
+    },
+    "user12343425452324424t534": {
+        "status": "Disponivel",
+        "mensagens": {
+            "cumprimento": {
+                "qtde_msgs": 5,
+                "mensagens": [
+                    "Olá, tudo bem?.",
+                    "Olá, tudo bem?.",
+                    "oi",
+                    "oi",
+                    "oi"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Tudo bem, tudo bem. Qual a sua dúvida?",
+                        "pergunta": "true"
+                    },
+                    {
+                        "resposta": "Olá, tudo bem? Gente, eu sou a B.IA, assistente virtual da Curadobia. Meu objetivo é ajudar você a resolver dúvidas e a propor soluções claras e práticas. Me sinto feliz por te ajudar. Que tudo tenha um bom fim!",
+                        "pergunta": "false"
+                    },
+                    {
+                        "resposta": "Tchau, tchau!",
+                        "pergunta": "false"
+                    },
+                    {
+                        "resposta": "Olá! Qual a sua intenção?",
+                        "pergunta": "true"
+                    },
+                    {
+                        "resposta": "Olá, tudo bem?",
+                        "pergunta": "true"
+                    }
+                ],
+                "infos_coletadas": {}
+            }
+        },
+        "first_doubt_counter": 0,
+        "actual_intent": "cumprimento",
+        "acao": "",
+        "prox_acao": "identificar_intencao"
+    },
+    "Ever2": {
+        "status": "Aguardando_feedback",
+        "mensagens": {
+            "cumprimento": {
+                "qtde_msgs": 1,
+                "mensagens": [
+                    "Olá, tudo bom?"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Olá, tudo bem? Qual é o motivo de sua consulta?",
+                        "pergunta": "true"
+                    }
+                ],
+                "infos_coletadas": {}
+            },
+            "intencao_irrelevante": {
+                "qtde_msgs": 1,
+                "mensagens": [
+                    "Gostaria de uma reccomendação de uma roupa para um casamento"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Poderia reenviar sua dúvida em outras palavras para que eu entenda melhor?"
+                    }
+                ],
+                "infos_coletadas": {}
+            },
+            "pedido_sugestao": {
+                "qtde_msgs": 4,
+                "mensagens": [
+                    "Quero uma recomendação de roupa para um casamento",
+                    " Não gostei, poderia recomendar roupas mais formais?",
+                    " Não gostei, poderia recomendar roupas mais formais?",
+                    " Olá, tenho uma duvida quanto à troca"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Eu acho que esses 3 modelos me encantam. A bolsa claroninha é muito legal pra um casamento, a bolsa é bem clássica. Essa blusa do Jörg, eu acho que ela é muito legal pra um casamento, é um vestido escultural, que fica muito arrumadão. E essa regata do MyBasic, eu acho que ela é muito legal pra um casamento, a regata é bem clássica, é muito fácil de usar. Qualquer delas você vai ficar muito bonito.",
+                        "pergunta": "false"
+                    },
+                    {
+                        "resposta": "Recomendo uma regata de tricô, o que é um modelo mais formal. A gente pode pensar no modelo Tata Knitwear, que é um tricô bem curto, mas com um ombro assim um pouco mais amplo. Tem uma estrutura um pouco mais interessante. E ela é em petróleo, que é uma cor um pouco mais escura, mas ainda assim, muito adequada para um casamento. E o preço é de R$ 320,00.",
+                        "pergunta": "false"
+                    }
+                ],
+                "infos_coletadas": {},
+                "slots_preenchidos": {
+                    "ocasiao": "casamento"
+                }
+            },
+            "duvida_troca": {
+                "qtde_msgs": 2,
+                "mensagens": [
+                    " Olá, tenho uma duvida quanto à troca",
+                    " Quais as condições para fazer além disso?"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "O prazo para realizar uma troca é de 7 dias corridos após recebimento do produto.",
+                        "pergunta": "false"
+                    }
+                ],
+                "infos_coletadas": {},
+                "slots_preenchidos": {
+                    "topico": "troca"
+                }
+            },
+            "duvida_compra": {
+                "qtde_msgs": 2,
+                "mensagens": [
+                    " Quais as condições para fazer além disso?",
+                    " Preciso parcelar"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "O Curadobia aceita parcelamento em até 4x no valor de R$ 50,00 ou mais, por meio do PIX.",
+                        "pergunta": "false"
+                    }
+                ],
+                "infos_coletadas": {},
+                "slots_preenchidos": {
+                    "topico": "parcelamento"
+                }
+            }
+        },
+        "first_doubt_counter": 0,
+        "actual_intent": "duvida_compra",
+        "acao": "consultar_base",
+        "prox_acao": ""
+    },
+    "Ever3": {
+        "status": "Aguardando_feedback",
+        "mensagens": {
+            "duvida_troca": {
+                "qtde_msgs": 3,
+                "mensagens": [
+                    "Olá, tudo bem? gostaria de fazer uma reclamação",
+                    "O meu pedido chegou com tamanho menor que eu pedi e com a cor diferente",
+                    "Não sei quando posso devolver?"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Tem alguma dúvida sobre a reclamação? Pode me dizer o número do pedido ou qual é a questão?",
+                        "pergunta": "true"
+                    },
+                    {
+                        "resposta": "O prazo para realizar a troca/devolução é de até 15 dias úteis contados a partir do recebimento do pedido. Você pode realizar a troca/devolução através do link que você encontra no e-mail de confirmação ou no seu painel de conta. Caso tenha alguma dúvida, nos comunique por aqui mesmo. O prazo para solucionar a devolução é de até 5 dias úteis contados a partir do recebimento do(s) produto(s) em condições de repositivo.",
+                        "pergunta": "false"
+                    }
+                ],
+                "infos_coletadas": {},
+                "slots_preenchidos": {
+                    "topico": "troca/devolução"
+                }
+            },
+            "reclamacao": {
+                "qtde_msgs": 2,
+                "mensagens": [
+                    "O meu pedido chegou com tamanho menor que eu pedi e com a cor diferente",
+                    "O Número é 1233333"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "O chamado já foi aberto. Agora, para que possamos ajudar com o melhor cuidado, poderia me informar o número do pedido?",
+                        "pergunta": "true"
+                    }
+                ],
+                "infos_coletadas": {},
+                "slots_preenchidos": {
+                    "descricao": "tamanho menor que eu pedi e com a cor diferente"
+                }
+            },
+            "duvida_compra": {
+                "qtde_msgs": 2,
+                "mensagens": [
+                    "O Número é 1233333",
+                    "Não sei quando posso devolver?"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Qual o prazo para devolver o produto que você comprou?",
+                        "pergunta": "true"
+                    }
+                ],
+                "infos_coletadas": {},
+                "slots_preenchidos": {
+                    "tipo": "frete"
+                }
+            }
+        },
+        "first_doubt_counter": 0,
+        "actual_intent": "duvida_troca",
+        "acao": "consultar_base",
+        "prox_acao": ""
+    },
+    "EEverrr": {
+        "status": "Disponivel",
+        "mensagens": {
+            "intencao_irrelevante": {
+                "qtde_msgs": 1,
+                "mensagens": [
+                    "Olá, tudo bem?"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Poderia reenviar sua dúvida em outras palavras para que eu entenda melhor?"
+                    }
+                ],
+                "infos_coletadas": {}
+            }
+        },
+        "first_doubt_counter": 0,
+        "actual_intent": "intencao_irrelevante",
+        "acao": "",
+        "prox_acao": "identificar_intencao"
+    },
+    "EEverrdr": {
+        "status": "Disponivel",
+        "mensagens": {
+            "cumprimento": {
+                "qtde_msgs": 1,
+                "mensagens": [
+                    "Olá, tudo bem?"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "tudo bom?",
+                        "pergunta": "true"
+                    }
+                ],
+                "infos_coletadas": {}
+            }
+        },
+        "first_doubt_counter": 0,
+        "actual_intent": "cumprimento",
+        "acao": "",
+        "prox_acao": "identificar_intencao"
+    },
+    "EEveerrdr": {
+        "status": "Aguardando_slots",
+        "mensagens": {
+            "cumprimento": {
+                "qtde_msgs": 1,
+                "mensagens": [
+                    "Olá, tudo bem?"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Olá, tudo bem? Gostaria de saber qual a minha data de vencimento do cartão?",
+                        "pergunta": "true"
+                    }
+                ],
+                "infos_coletadas": {}
+            },
+            "pedido_sugestao": {
+                "qtde_msgs": 8,
+                "mensagens": [
+                    "Gostaria de uma sugestão de roupa para formatura",
+                    "Poderia recomendar algo mais formal e para pessoas altas?",
+                    "Poderia recomendar algo mais formal e para pessoas altas?",
+                    "Poderia recomendar algo mais formal e para pessoas altas?",
+                    "Poderia recomendar algo mais formal e para pessoas altas?",
+                    "Poderia recomendar algo mais formal e para pessoas altas?",
+                    "Poderia recomendar algo mais formal e para pessoas altas?",
+                    "Gosto de roupas mais trevosas"
+                ],
+                "respostas": [
+                    {
+                        "resposta": "Uma regata ou um body chique podem ser excelentes opções para formatura. A regata chiquetosa tem um modelagem mais moderna e a body chiqueria um pouco mais arrumadona. E ainda tem o body arrumado que é muito interessante. Qualquer deles tem um peso certeiro pra você ficar com confiança.",
+                        "pergunta": "false"
+                    },
+                    {
+                        "resposta": "O que a gente pensa sobre a blusa modernety?",
+                        "pergunta": "true"
+                    },
+                    {
+                        "resposta": "Recomendo a PANTALONA PAH (CALÇA PREGAS) e a BLUSA GALERISTA (BLUSA HAEDO). O primeiro tem um tom mais neutro e o segundo tem uma estrutura mais casual, mas ainda com um toque de elegância.",
+                        "pergunta": "false"
+                    },
+                    {
+                        "resposta": "Blusa Galerista ou Regata Chiqetosa podem ser ótimo(s) pedido(s) para formatura. A primeira é mais formal e a segunda, mais despojada. Pode me dar uma dica sobre o seu estilo preferido?",
+                        "pergunta": "true"
+                    }
+                ],
+                "infos_coletadas": {},
+                "slots_preenchidos": {
+                    "ocasiao": "formatura"
+                }
+            }
+        },
+        "first_doubt_counter": 3,
+        "actual_intent": "pedido_sugestao",
+        "acao": "consultar_catalogo",
+        "prox_acao": "fornece_info"
+    }
+}

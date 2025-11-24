@@ -1,0 +1,883 @@
+text,y_true,y_pred
+Olá! Sim,cumprimento,cumprimento
+essa BLUSA PHYNA está em quais cores?,duvida_compra,duvida_compra
+impressionada com a qualidade da costura,elogio,reclamacao
+"obrigada meninas, fiquem bem",encerramento,encerramento
+tô ouvindo música internacional,intencao_irrelevante,intencao_irrelevante
+"oi, a SAIA ACINTURANTE tem opção midi?",duvida_compra,duvida_compra
+,intencao_irrelevante,intencao_irrelevante
+consigo um vídeo ensinando a usar essa peça reversível?,pedido_midia,pedido_midia
+essa jaqueta é mais oversized ou justa?,duvida_compra,duvida_compra
+Ah ok obrigada,encerramento,encerramento
+"oi, o COLAR SURPRESA tem banho antialérgico?",duvida_compra,duvida_compra
+a BOLSA ANDA SOZINHA tem corrente de ombro?,duvida_compra,duvida_compra
+minha compra sumiu do histórico,reclamacao,reclamacao
+esse casaco está em promoção?,intencao_compra,duvida_compra
+"Ola. Eu amei a SAIA UNICA D-aura, mas infelizmente não deu certo, nem o Tam 1 nem o tam 3. Comprei o Tam 1 me baseando nas medidas, tenho cintura 75 e quadril 95. A saia tem um elástico na cintura muito firme e “ pouco elástico “, não subiu no meu quadril. Troquei pelo tam 3 e ficou enorme em mim. Talvez se tivesse um zíper embutido na lateral o tam 1 daria perfeitamente em mim.",reclamacao,duvida_troca
+a entrega foi para outro bairro,reclamacao,reclamacao
+vocês têm cores diferentes desse modelo?,intencao_compra,intencao_compra
+"tentei comprar no site e o pagamento não foi aprovado, mesmo com limite",reclamacao,reclamacao
+"oi, que roupa vcs indicam para passeio em shopping?",pedido_sugestao,pedido_sugestao
+posso devolver sem custo se a peça não serviu?,duvida_troca,duvida_troca
+posso trocar mais de uma peça da mesma compra?,duvida_troca,duvida_troca
+há algum custo para fazer a troca?,duvida_troca,duvida_troca
+como sei se a peça está apta para devolução?,duvida_troca,duvida_troca
+"amei demais, já vou indicar pras minhas amigas",elogio,elogio
+"certo, obrigada, fiquem bem",encerramento,encerramento
+"oi, que blusa vcs sugerem para usar em almoço formal?",pedido_sugestao,pedido_sugestao
+onde e a loja?,duvida_compra,duvida_compra
+"bom, tudo certo, até logo",encerramento,encerramento
+"se eu devolver, o frete também é reembolsado?",duvida_troca,duvida_troca
+"fiz uma compra no aplicativo, a troca é pelo mesmo canal?",duvida_troca,duvida_troca
+"queria ver como fica esse vestido no corpo em movimento, têm vídeo?",pedido_midia,pedido_midia
+"oi, sou influenciadora fitness e queria representar a marca",pedido_parceria,pedido_parceria
+gostaria de saber se meu pedido já foi enviado,duvida_compra,duvida_compra
+comprei e veio produto usado,reclamacao,reclamacao
+esse vestido é midi ou longo?,intencao_compra,duvida_compra
+"essa cor é maravilhosa, acertaram em cheio",elogio,intencao_compra
+"Bom dia, Bom dia,",cumprimento,cumprimento
+Consigo sim. Vou tentar. Refaço o pedido né. Muito obrigada,intencao_compra,encerramento
+"Ola, bom dia! Tudo bem. Gostaria de devolver duas peças que recebi. Como devo fazer?",duvida_troca,duvida_troca
+você gosta de futebol?,intencao_irrelevante,intencao_irrelevante
+Esse,intencao_irrelevante,intencao_compra
+"Puxa, que pensa, mesmo!!! Gostaria por gentileza então a reversa, devolução e estorno",duvida_troca,duvida_troca
+Obrigadíssima!,encerramento,intencao_irrelevante
+"olá meninas, obrigada por tudo",cumprimento,cumprimento
+"Ok, você vai receber a 2?",duvida_compra,intencao_irrelevante
+"oi, a A GLADIADORA PRETA tem salto quadrado?",duvida_compra,duvida_compra
+recebi peça com cheiro estranho,reclamacao,reclamacao
+posso pedir pelo site e retirar na loja física?,intencao_compra,duvida_troca
+"bom dia, a CAMISA DE PRESENÇA ainda está disponível?",duvida_compra,duvida_compra
+"certo, obrigada por tudo",encerramento,encerramento
+"Obrigada,  mas meu tamanho é 42/44",duvida_compra,encerramento
+vai ter reposição dessa calça?,duvida_compra,intencao_compra
+o tecido da peça veio manchado,reclamacao,reclamacao
+bom dia. gostei da calça. vai ter no site? obrigada,intencao_compra,duvida_compra
+gosto de gatos pretos,intencao_irrelevante,intencao_irrelevante
+"Bom dia,",cumprimento,cumprimento
+essa peça tá na promoção?,intencao_compra,duvida_compra
+vocês entregam em até quantos dias?,intencao_compra,intencao_compra
+Olá! Enviando essa mensagem para falar de devolução,duvida_troca,duvida_troca
+"valeu, fiquem bem",encerramento,encerramento
+Sim,encerramento,intencao_irrelevante
+Oie!! Vocês tem aquele trench  coat verde no tamanho P? Ele é quente?,duvida_compra,duvida_compra
+o pedido está parado no centro de distribuição,reclamacao,reclamacao
+"oi, a SAIA ANO TODO é midi ou longa?",duvida_compra,duvida_compra
+recebi um número menor do que pedi,reclamacao,reclamacao
+Oi boa tarde,cumprimento,cumprimento
+esse VESTIDO INVERNAL é de lã?,duvida_compra,duvida_compra
+essa BLUSA ACINTURANTE tem manga bufante?,duvida_compra,duvida_compra
+será que a BLUSA MODERNOSA fica boa pra sair com amigas?,pedido_sugestao,pedido_sugestao
+tem essa calça em cor preta?,intencao_compra,intencao_compra
+"oi, tenho uma agência de produção de moda e queria oferecer serviços",pedido_parceria,pedido_parceria
+"oi, a BLUSA MOLONA já está no tamanho GG?",duvida_compra,duvida_compra
+hoje acordei animado,intencao_irrelevante,intencao_irrelevante
+"oi, bom dia meninas lindas",cumprimento,cumprimento
+que delícia receber um pacote tão caprichado,elogio,duvida_compra
+"adorei, obrigada vcs!",elogio,encerramento
+Eba!! Eu vou amar participar!,intencao_irrelevante,intencao_irrelevante
+"obrigada, boa tarde ",encerramento,encerramento
+essa SANDÁLIA WOW CARAMELO tem sola antiderrapante?,duvida_compra,duvida_compra
+"Olá, não estou conseguindo concluir a compra. Primeiro deu um erro ao final de tudo e depois erro de senha. Não consigo fazer o reset pq não recebo o email para essa finalidade. Quero comprar uma calça jeans. Essa aqui. Tam 36",intencao_compra,reclamacao
+essa blusa é de algodão?,intencao_compra,duvida_compra
+ahhh maravilha mto obrigada ainda hj vou efetuar a compra da calça,intencao_compra,encerramento
+essa jaqueta é a mais linda que já tive,elogio,elogio
+"se não tiver o tamanho certo em estoque, como funciona a troca?",duvida_troca,duvida_troca
+"oi, a CALÇA RELAX é reta ou flare?",duvida_compra,duvida_compra
+não recebi o comprovante de pagamento,reclamacao,reclamacao
+tô chegando!,intencao_irrelevante,intencao_irrelevante
+"comprei mas não sei amarrar, podem enviar tutorial em vídeo?",pedido_midia,pedido_midia
+"vi uma calça parecida aqui, mas só achei engraçado o nome",intencao_irrelevante,intencao_irrelevante
+o atendimento por e-mail não respondeu meu caso,reclamacao,reclamacao
+uhuu,cumprimento,intencao_irrelevante
+Olá. Obrigada. O q faço? Entro no link novamente?,duvida_compra,encerramento
+"achei lindo no site, mas no corpo não sei ajustar… tem vídeo mostrando?",pedido_midia,pedido_midia
+cada vez que compro fico mais satisfeita,elogio,elogio
+bom diaaa! desejo um lindo dia,cumprimento,cumprimento
+"oi, quero dicas de roupas para usar no calorão",pedido_sugestao,pedido_sugestao
+e a blusa?,duvida_compra,pedido_sugestao
+"oi, preciso de sugestão de vestido para casamento à tarde",pedido_sugestao,pedido_sugestao
+o zíper da calça quebrou no primeiro uso,reclamacao,reclamacao
+vcs sempre surpreendendo com coisas lindas,elogio,elogio
+a troca pode ser feita por outro produto de valor menor?,duvida_troca,duvida_troca
+o VESTIDO DOIS EM UM vem com duas faixas?,duvida_compra,duvida_compra
+"oi, esse TRICOT DELÍCIA é bem quentinho?",duvida_compra,duvida_compra
+a calça veio sem botão,reclamacao,reclamacao
+Sim,intencao_irrelevante,intencao_irrelevante
+"oi, o TRICOT GLAM tem brilho metálico?",duvida_compra,duvida_compra
+essa camiseta branca tá disponível em GG?,intencao_compra,intencao_compra
+"obrigada por tudo, até breve",encerramento,encerramento
+comprei e não consigo acessar meus dados,reclamacao,reclamacao
+gosto de escutar rock clássico,intencao_irrelevante,intencao_irrelevante
+vocês trabalham com frete grátis acima de qual valor?,duvida_compra,intencao_compra
+tô pensando em aprender francês,intencao_irrelevante,intencao_irrelevante
+"a cor não ficou como eu esperava, dá pra trocar?",duvida_troca,duvida_troca
+recebi produto com mau cheiro,reclamacao,reclamacao
+o produto não corresponde às fotos do site,reclamacao,reclamacao
+"oi, a SANDÁLIA ARTSY vem em quais cores?",duvida_compra,duvida_compra
+Ola. Será que a Bia faz consultoria individual?,duvida_compra,pedido_sugestao
+gostaria de comprar essa calça preta,intencao_compra,intencao_compra
+preciso de sugestões de looks para primavera,pedido_sugestao,pedido_sugestao
+Ahh que pena! Por enquanto não! Obrigada!,encerramento,intencao_irrelevante
+como solicitar devolução de acessório?,duvida_troca,duvida_troca
+Perfeito! Obrigada ,encerramento,encerramento
+Bom dia!! Ok! Obrigada,encerramento,encerramento
+não consigo gerar a etiqueta de troca no site,reclamacao,reclamacao
+Bia ,cumprimento,duvida_compra
+"oi, a CAMISA VIAJANTE tem manga longa também?",duvida_compra,duvida_compra
+não consigo solicitar devolução,reclamacao,duvida_troca
+"parabéns, vcs transformam moda em arte",elogio,elogio
+outra dúvida é sobre o tom certinho dessa jaqueta. no site achei que estava num tom diferente dos stories,duvida_compra,duvida_compra
+vocês têm política de devolução?,intencao_compra,duvida_troca
+essa peça é de coleção nova ou antiga?,duvida_compra,duvida_compra
+essa CALÇA TODO DIA é skinny?,duvida_compra,duvida_compra
+"adorei o mimo que veio junto, muito atenciosos",elogio,elogio
+adoro desenho animado,intencao_irrelevante,intencao_irrelevante
+"se eu pedir troca, preciso pagar novo frete?",duvida_troca,duvida_troca
+"Não, obrigada!",encerramento,encerramento
+"obrigada, até mais tarde ",encerramento,encerramento
+"oi, a SANDÁLIA CURINGASSA já está disponível no 38?",duvida_compra,duvida_compra
+"Eu gostsria de trocar uma camisa q comprei c vcs, pedido #658. Ficou muito grande. Comprei gg. Gostaria de trocar pela g. Mandei email p vcs tbem. Meu CPF . Nome completo. Como devo proceder?",duvida_troca,duvida_troca
+bom dia! que seja um dia iluminado,cumprimento,cumprimento
+a calça que recebi está desfiando,reclamacao,reclamacao
+gosto de praia no inverno,intencao_irrelevante,intencao_irrelevante
+vocês entregam em condomínio?,intencao_compra,intencao_compra
+adoro ver filmes antigos,intencao_irrelevante,intencao_irrelevante
+"oi, o BRINCO DECÔ está em estoque ainda?",duvida_compra,duvida_compra
+"Ah, puxa, que bacana! A Bia é muito especial, acho que ontem fiquei empolgada com a possibilidade de ter a saia no meu tamanho e não agradeci o suficiente  Muito, muito obrigada pela atenção! Esse projeto dela é muito incrível!  Eu visto 38, imagino que a saia seja de número 2",duvida_compra,duvida_compra
+"obrigada pela agilidade, chegou rapidinho",elogio,encerramento
+o rastreio mostra entregue mas não recebi nada,reclamacao,reclamacao
+adoro gatos preguiçosos,intencao_irrelevante,intencao_irrelevante
+esse BODY COMBINANTE é de tecido canelado?,duvida_compra,duvida_compra
+vocês têm vídeo mostrando a peça em alguém em movimento?,pedido_midia,pedido_midia
+o TRICOT DELÍCIA tem manga bufante?,duvida_compra,duvida_compra
+"Oi boa noite, Vcs entregam no Rio de Janeiro? Tem loja física em SP?",duvida_compra,intencao_compra
+"Bom dia. Gostaria de tirar uma dúvida  sobre A CAMISA BRANCA MyBasic SKU MB006005GG. Nas medidas do busto aparece P73         e M75,5. Não entendi pq, em regra, as medidas são na casa dos 90cm. Minhas medidas: 93 cm de busto 78 cm de cintura 98 cm de quadril",duvida_compra,duvida_compra
+Oii...meu nome é Alzira. Gostei da bolsa molona,intencao_compra,duvida_compra
+"oi, a VESTIDO FLUIDÃO já voltou em estoque?",duvida_compra,duvida_compra
+"olá, vocês fazem parcerias com blogs de moda?",pedido_parceria,pedido_parceria
+experimentei essa jaqueta. maravilhosa,intencao_compra,intencao_compra
+"oi curadobia, vcs são ótimas",cumprimento,cumprimento
+quero comprar esse macacão jeans,intencao_compra,intencao_compra
+"deu certo, sim. obrigada",encerramento,encerramento
+"oi, sou consultora de imagem e gostaria de trabalhar junto à marca",pedido_parceria,pedido_parceria
+a peça veio com tecido rasgado,reclamacao,reclamacao
+adoro comida japonesa,intencao_irrelevante,intencao_irrelevante
+"Olá, posso assistir sem câmera ligada?",intencao_irrelevante,duvida_troca
+,intencao_irrelevante,intencao_irrelevante
+recebi pedido incompleto,reclamacao,reclamacao
+como embalo a peça para devolução?,duvida_troca,duvida_troca
+será que a JAQUETA RELAX combina com vestido midi?,pedido_sugestao,pedido_sugestao
+ola! por favor algum retorno?,duvida_compra,duvida_compra
+"comprei errado, consigo cancelar antes do envio?",duvida_troca,reclamacao
+tô morrendo de calor,intencao_irrelevante,intencao_irrelevante
+"muito obrigada, um abraço ",encerramento,encerramento
+"Obrigada pela atenção e gentileza, Ana!",encerramento,encerramento
+a entrega demorou além do prazo informado,reclamacao,duvida_compra
+,intencao_irrelevante,intencao_irrelevante
+oi gente linda ,cumprimento,cumprimento
+olá! bom dia eu amei a blusa branca tcharam  mas gostaria de experimentar antes de comprar. é possível?  obrigada,duvida_compra,intencao_compra
+não consigo trocar no aplicativo,reclamacao,reclamacao
+gostaria de sugestões de peças para uma viagem de inverno,pedido_sugestao,pedido_sugestao
+meu pedido ainda não chegou e já passou do prazo de entrega,reclamacao,reclamacao
+Foi! Bj,encerramento,reclamacao
+"obrigada, adorei o atendimento",encerramento,encerramento
+! Obrigada Já fiz meu cadastro.,encerramento,intencao_irrelevante
+"ótimo, até amanhã ",encerramento,encerramento
+Ok,encerramento,encerramento
+"certo, obrigada meninas",encerramento,encerramento
+essa PANTALONA PAH é adequada para casamento à noite?,pedido_sugestao,duvida_compra
+"oi, qual look vcs recomendam para casamento na praia?",pedido_sugestao,pedido_sugestao
+"oi, qual o link para esse vestido específico?",duvida_compra,duvida_compra
+"Oie, tudo bem também. Ah jura, ficarei tão feliz",cumprimento,cumprimento
+"obrigada pelo retorno teria as medidas do 42 pois sou , em algumas marcas , 44 e em outras , 42",duvida_compra,encerramento
+"já tentei, mas não sei se é meu tamanho ou se amarrei errado… têm tutorial?",pedido_midia,duvida_compra
+essa CAMISA TÔ CHIC vem em seda também?,duvida_compra,duvida_compra
+"oi, a BLUSA MODERNOSA já voltou no tamanho M?",duvida_compra,duvida_compra
+"tchau meninas, fiquem bem",encerramento,encerramento
+vocês têm promoção leve 3 pague 2?,intencao_compra,duvida_compra
+não recebi a sacola de presente que solicitei,reclamacao,reclamacao
+"oi, a BOLSA MOLONA já foi lançada em marrom?",duvida_compra,duvida_compra
+"olá equipe, tudo certinho?",cumprimento,cumprimento
+   ,intencao_irrelevante,intencao_irrelevante
+"Olá. Chamei vcs, q gentilmente me responderam e eu não continuei.",cumprimento,reclamacao
+como sei quando meu estorno foi processado?,duvida_troca,duvida_troca
+quero sugestão de calça estilosa para balada,pedido_sugestao,pedido_sugestao
+posso trocar em qualquer loja física da rede?,duvida_troca,duvida_troca
+posso devolver direto no centro de distribuição?,duvida_troca,duvida_troca
+"Oi! Meu interesse é conhecer as roupas e também obter o endereço, se tiverem uma loja física.",duvida_compra,pedido_parceria
+e quadril ?,duvida_compra,duvida_compra
+o pacote chegou aberto,reclamacao,reclamacao
+o casaco está desfiando,reclamacao,reclamacao
+"oi, qual look vcs recomendam para usar no escritório?",pedido_sugestao,pedido_sugestao
+essa BOLSA VIAJANTE é de couro sintético?,duvida_compra,intencao_compra
+"certo, obrigada por tudo, até mais",encerramento,encerramento
+"Ótimo, muito obrigada",encerramento,encerramento
+aiiiin que pena eu queria usar nas fotos que irei fazer amanhã,intencao_irrelevante,intencao_irrelevante
+Bom dia! Meu pedido#825 ( bolsa Molona da Guarda Mundo) não foi entregue/ e hoje fazem 10 dias úteis! Aguardo informação!,reclamacao,duvida_compra
+Olá. Vc tem um retorno sobre o meu pedido de devolução?,reclamacao,duvida_troca
+gostaria de saber se consigo pagar via PIX,duvida_compra,intencao_compra
+não recebi o e-mail de rastreamento,reclamacao,reclamacao
+Pedido 518. Devolução por favor,duvida_troca,duvida_troca
+"oi, a SANDÁLIA GALERISTA já está disponível em prata?",duvida_compra,duvida_compra
+"oi, espero que estejam ótimas",cumprimento,cumprimento
+"boa noite. estou com duvidas sobre o tamanho da saia unica, visto 42 , mas as medidas no quadro de tamanhos parecem grandes, mas existe a informação de que o tamanho 1 corresponde ao 36…. ",duvida_compra,duvida_compra
+preciso de sugestões de roupas leves para verão,pedido_sugestao,pedido_sugestao
+"até a próxima, obrigada",encerramento,encerramento
+Obrigada. Agradeço muito. E posso arcar com o custo do motoboy.,encerramento,encerramento
+"oi, sempre uma alegria falar com vcs",cumprimento,cumprimento
+posso trocar produto usado só para provar?,duvida_troca,duvida_troca
+"olá, a BLUSA FELIZONA já foi reposta no site?",duvida_compra,duvida_compra
+"Oi, bom dia. Vcs esqueceram de mim!???",reclamacao,cumprimento
+"oi, boa tarde iluminada",cumprimento,cumprimento
+o produto tem defeito no zíper,reclamacao,reclamacao
+alguém sabe receita de brigadeiro?,intencao_irrelevante,intencao_irrelevante
+"olá, tenho interesse em trabalhar com consignação de peças Curadobia",pedido_parceria,pedido_parceria
+Obrigada. Se tiver como me enviar um link de pagamento agradeço,intencao_compra,duvida_compra
+hoje vi um arco-íris,intencao_irrelevante,intencao_irrelevante
+"olá curadobia, como estão as coisas?",cumprimento,cumprimento
+posso trocar por uma peça de outra coleção?,duvida_troca,duvida_troca
+adorei o toque delicado da peça,elogio,elogio
+esse casaco tá disponível em lã?,intencao_compra,intencao_compra
+"oi meninas, que alegria estar aqui",cumprimento,cumprimento
+não consigo trocar pelo tamanho certo,reclamacao,reclamacao
+"boa tarde, pessoal! tudo bem? estava namorando um macacão verde no site da marca d-aura, porém não localizei mais . saiu de coleção? não terá reposição? aguardo. obrigada milene",duvida_compra,duvida_compra
+deu certo mas a peça que eu queria acabou…,intencao_compra,duvida_troca
+quero sugestão de look para usar em evento noturno,pedido_sugestao,pedido_sugestao
+"oi, a CALÇA FACINHA tem guia de tamanhos?",duvida_compra,duvida_compra
+vocês fazem primeira troca gratuita?,duvida_troca,duvida_troca
+preciso comprar caderno novo,intencao_irrelevante,intencao_irrelevante
+"oi, a BOLSA CEO cabe laptop de 15”?",duvida_compra,duvida_compra
+lindíssima,elogio,encerramento
+"essa bolsa é maravilhosa, já virou minha favorita",elogio,elogio
+"boa tarde, a entrega é feita por transportadora?",duvida_compra,duvida_compra
+esse sapato vem em caixa especial?,intencao_compra,intencao_compra
+posso trocar depois se não servir?,intencao_compra,duvida_troca
+"oi meninas lindas, bom dia",cumprimento,cumprimento
+"oi, vocês têm programa de afiliados ou representantes?",pedido_parceria,duvida_compra
+essa BOLSA TÔ PRONTA tem divisórias internas?,duvida_compra,intencao_compra
+"oi, a BLUSA MINIMAL vem em algodão?",duvida_compra,duvida_compra
+"oi, a SANDÁLIA WOW PRETA já foi lançada no 38?",duvida_compra,duvida_compra
+"Boa tarde! Infelizmente não conseguirei participar do encontro de hoje, pois minha filha chegou da escola passando mal e vou precisar levá-la no pronto atendimento. Sinto muito. Obrigada. Alessandra Faro",intencao_irrelevante,reclamacao
+como faço pra aplicar o cupom de desconto?,intencao_compra,duvida_compra
+"obrigada, até breve ",encerramento,encerramento
+"oi, a BOLSA ANDA SOZINHA tem versão preta?",duvida_compra,duvida_compra
+Oba!!  Entrega na casa da Bia né?!,duvida_compra,duvida_compra
+"Oi, meninas!! Tudo bom? Com um pouco de dificuldade para fazer a devolução da peça com a LOFT . Eles indicaram tentativa de retirada, porém não é verdade. Hoje seria a 2a tentativa mas ninguém passou",reclamacao,duvida_troca
+essa SANDÁLIA WOW PRETA já está no tamanho 39?,duvida_compra,duvida_compra
+recebi uma blusa com tecido rasgado,reclamacao,reclamacao
+vcs me indicam uma jaqueta boa para meia estação?,pedido_sugestao,pedido_sugestao
+e a calça é de onde?,duvida_compra,duvida_compra
+bom dia! consegue me mandar o vídeo?,pedido_midia,pedido_midia
+vocês fazem troca de presente comprado no site?,duvida_troca,duvida_troca
+"acho que vi uma promoção de blusa, mas esqueci onde",intencao_irrelevante,intencao_irrelevante
+Olá entregue lá na portaria. Vc pede pra checarem ?,duvida_compra,intencao_irrelevante
+Anália,intencao_irrelevante,intencao_irrelevante
+"oi, a BOLSA CEO vem com alça removível?",duvida_compra,duvida_compra
+bem e vc ana!!  muito obrigada,encerramento,encerramento
+Obrigada! Vou acompanhar junto ao cartão,encerramento,encerramento
+queria comer pastel agora,intencao_irrelevante,intencao_irrelevante
+recebi um produto com costura torta,reclamacao,reclamacao
+"Oi. Mande um beijo pra Bia, adoro ela. Adorei minha compra",encerramento,elogio
+tô sem paciência hoje,intencao_irrelevante,intencao_irrelevante
+"oi, gostaria de saber se vocês contratam influenciadores para campanhas pagas",pedido_parceria,pedido_parceria
+a loja não me deu nota fiscal,reclamacao,reclamacao
+Compro a noite então. Obrigada,intencao_compra,encerramento
+"oi, ainda tem esse item no estoque?",duvida_compra,duvida_compra
+essa JAQUETA CHEGUEI tem capuz?,duvida_compra,duvida_compra
+essa peça chega até quando se eu comprar hoje?,intencao_compra,intencao_compra
+"Já está funcionando com o Gmail. Obrigada. Qual seu nome, por gentileza?!",cumprimento,duvida_compra
+meu vizinho tá fazendo reforma,intencao_irrelevante,intencao_irrelevante
+Obrigada!,encerramento,encerramento
+"adorei o evento, cheio de boas energias",elogio,elogio
+tem esse modelo em outras cores?,intencao_compra,duvida_compra
+"comprei presente errado, posso trocar depois?",duvida_troca,duvida_troca
+"oi, vcs poderiam me sugerir um look para casamento de dia?",pedido_sugestao,pedido_sugestao
+"Agora Já entraram em contato, tudo encaminhado. Muito obrigada.",encerramento,encerramento
+Mas provavelmente não conseguirei,intencao_irrelevante,intencao_irrelevante
+essa BLUSA MOLONA é canelada?,duvida_compra,duvida_compra
+recebi produto manchado,reclamacao,reclamacao
+essa camiseta é slim fit?,intencao_compra,intencao_compra
+a CALÇA RELAX tem cós elástico ajustável?,duvida_compra,duvida_compra
+quero garantir esse vestido antes de esgotar,intencao_compra,intencao_compra
+"olá equipe querida, bom dia ",cumprimento,cumprimento
+"Ok! Semana corrida, vou salvar sim",encerramento,encerramento
+não consigo contato pelo telefone,reclamacao,reclamacao
+que honra  já comprei 3 peças da curadobia amando ,elogio,pedido_parceria
+"oi, tudo ótimo por aí?",cumprimento,cumprimento
+"Boa tarde, Qual valor desse vestido? Quais tamanhos?",duvida_compra,duvida_compra
+"quero devolver, mas não sei como gerar o código de postagem",duvida_troca,duvida_troca
+"se eu pedir troca, posso mudar o endereço de entrega?",duvida_troca,duvida_troca
+o tecido é áspero e desconfortável,reclamacao,reclamacao
+"olá, qual o link pra finalizar a compra?",duvida_compra,intencao_compra
+"oi, quero ideias de looks monocromáticos",pedido_sugestao,pedido_sugestao
+adoro filme de terror,intencao_irrelevante,intencao_irrelevante
+posso trocar se comprei em outro estado?,duvida_troca,duvida_troca
+Consegui. Obrigada,encerramento,encerramento
+comprei um vestido e veio com tecido manchado,reclamacao,reclamacao
+"oi, o BODY ARRUMADÃO está disponível no P?",duvida_compra,duvida_compra
+posso pedir devolução mesmo se comprei com desconto de cupom?,duvida_troca,duvida_troca
+como funciona se eu quiser trocar duas vezes a mesma peça?,duvida_troca,duvida_troca
+ok!! entendi. obrigada pelo retorno. um abraço,encerramento,encerramento
+Que ótimo! Muito obrigada.,encerramento,encerramento
+"oi, o BRINCO CHIQUERIA está em estoque ainda?",duvida_compra,duvida_compra
+o BODY CLASSUDÃO é de manga longa?,duvida_compra,duvida_compra
+Vou no site? Como faço?,duvida_compra,duvida_compra
+"Sim’ prefiro devolver, diante da impossibilidade de troca e uso’ .",duvida_troca,duvida_troca
+essa CALÇA DIFERENTEX serve para evento social?,pedido_sugestao,pedido_sugestao
+qual a marca do tenis? legal mto obrigada ,duvida_compra,encerramento
+esse blazer combina com calça do mesmo tecido?,intencao_compra,pedido_sugestao
+"Olá Ana, tudo bem? Conseguiu checar?",duvida_compra,cumprimento
+"bom dia lindas, obrigada ",cumprimento,cumprimento
+"vcs sabem como valorizar cada detalhe, parabéns",elogio,elogio
+me sugerem um look confortável para o dia a dia de trabalho,pedido_sugestao,pedido_sugestao
+"oi, vocês trabalham com colaborações com artistas locais?",pedido_parceria,pedido_parceria
+alguém sabe cozinhar risoto?,intencao_irrelevante,intencao_irrelevante
+"oi, a BOLSA CEO já foi lançada em bege?",duvida_compra,duvida_compra
+recebi produto com cheiro forte,reclamacao,reclamacao
+"obrigada, bom resto de tarde",encerramento,encerramento
+essa blusa é de malha ou algodão?,duvida_compra,duvida_compra
+adoro quando faz sol,intencao_irrelevante,intencao_irrelevante
+"oi curadobia, obrigada sempre ",cumprimento,cumprimento
+esqueci o guarda-chuva em casa,intencao_irrelevante,intencao_irrelevante
+"certo, obrigada meninas",encerramento,encerramento
+o TRICÔ BASIQUETY já foi reposto no G?,duvida_compra,duvida_compra
+vocês têm esse vestido em vermelho?,intencao_compra,intencao_compra
+recebi peça amassada,reclamacao,reclamacao
+posso trocar por outro modelo ou só pelo mesmo?,duvida_troca,duvida_troca
+"oi, o BODY ARRUMADÃO tem bojo removível?",duvida_compra,duvida_compra
+quero uma saia igual a essa da foto,intencao_compra,intencao_compra
+"oi, qual o material dessa sandália?",duvida_compra,duvida_compra
+essa SANDÁLIA MINIMAL tem salto de corda?,duvida_compra,duvida_compra
+quero saber se tem pronta entrega dessa bolsa,intencao_compra,intencao_compra
+comprei no débito e não confirmaram o pagamento,reclamacao,reclamacao
+você acha que a CAMISA DE PRESENÇA combina para reunião?,pedido_sugestao,pedido_sugestao
+não consigo finalizar o cadastro,reclamacao,reclamacao
+impressionante como tudo é de bom gosto,elogio,elogio
+recebi produto diferente da foto,reclamacao,reclamacao
+isso é curadobia hein!,elogio,intencao_irrelevante
+"Olá, boa tarde! Recebi os dois pedidos no mesmo dia",intencao_irrelevante,cumprimento
+,intencao_irrelevante,intencao_irrelevante
+"oi, que calçado combina com vestido longo?",pedido_sugestao,pedido_sugestao
+meu pedido sumiu do rastreamento,reclamacao,reclamacao
+"oi, que prazer falar com vcs",cumprimento,cumprimento
+,intencao_irrelevante,intencao_irrelevante
+meu cupom não funcionou e paguei preço cheio,reclamacao,reclamacao
+"oi, vcs podem indicar saia midi elegante?",pedido_sugestao,pedido_sugestao
+alguém sabe receita de bolo simples?,intencao_irrelevante,intencao_irrelevante
+comprei duas peças e recebi só uma,reclamacao,reclamacao
+"ok, obrigada pelo retorno",encerramento,encerramento
+o produto que comprei está diferente da foto,reclamacao,reclamacao
+"obrigada, até já",encerramento,encerramento
+"tudo certo, valeu gente",encerramento,encerramento
+"oi, quero uma sugestão de look para evento ao ar livre",pedido_sugestao,pedido_sugestao
+bom dia! passando só pra dar um oi rápido,cumprimento,cumprimento
+bom dia equipe linda ,cumprimento,cumprimento
+"na verdade eu já assisti ao vídeo do casaco no site curadobia várias vezes para tentar chegar a essa conclusão, mas não consegui",duvida_compra,reclamacao
+quero sugestão de roupa para jantar ao ar livre,pedido_sugestao,pedido_sugestao
+"ótimo, fiquem bem ",encerramento,encerramento
+Página caiu fechou,reclamacao,encerramento
+Ok. Bj,encerramento,encerramento
+comprei duas peças e recebi só uma,reclamacao,reclamacao
+"oi, a BLUSA NA ESTICA tem opções em listrado?",duvida_compra,duvida_compra
+não consigo cancelar a compra pelo site,reclamacao,reclamacao
+comprei no cartão de crédito e não recebi confirmação,reclamacao,reclamacao
+"Ola. Estou comprando esses itens no site mas não tenho certeza do tamanho. Eu sou 34/36. Vi os tamanhos que a Bia usa em cada foto, mas ela eh que tamanho?",duvida_compra,duvida_compra
+"se a peça veio errada, trocam sem custo?",duvida_troca,duvida_troca
+"Ok, agradeço a atenção",encerramento,encerramento
+"oi oi, sempre ótimo falar com vcs",cumprimento,cumprimento
+recebi um produto com odor forte,reclamacao,reclamacao
+sua roupa jeans é de onde?,duvida_compra,duvida_compra
+como comprar ?,duvida_compra,duvida_compra
+o reembolso pode ser feito por transferência bancária?,duvida_troca,duvida_troca
+cadê? quero,intencao_compra,intencao_compra
+"bia, tudo bem? tenho uma festa bem legal e o traje é black and white. pensei na blusa pah, mas queria saber se o tecido fica vistoso e se você recomenda alguma calça mais festa para combinar. beijos  julie",pedido_sugestao,pedido_sugestao
+"oi oi, espero que estejam bem sempre",cumprimento,cumprimento
+"vi uma promoção no site, mas entrei só por curiosidade",intencao_irrelevante,intencao_irrelevante
+comprei e não recebi e-mail de confirmação,reclamacao,reclamacao
+não consigo emitir etiqueta de devolução,reclamacao,reclamacao
+Tudo bem e vc?,cumprimento,cumprimento
+o botão da camisa veio solto,reclamacao,reclamacao
+acho que vai chover de novo,intencao_irrelevante,intencao_irrelevante
+"oi, a BLUSA NA ESTICA está no tamanho G?",duvida_compra,duvida_compra
+essa sandália calça certo ?calço 36 .será que preciso comprar 37 ?,duvida_compra,pedido_sugestao
+"preciso da etiqueta para devolução, como solicito?",duvida_troca,duvida_troca
+quais cores tem?,duvida_compra,duvida_compra
+que lindo tudo!,elogio,elogio
+vcs sugerem qual blusa para look com alfaiataria?,pedido_sugestao,pedido_sugestao
+o VESTIDO OLHA ELA é bem acinturado?,duvida_compra,intencao_compra
+"obrigada, até semana que vem ",encerramento,encerramento
+"fiz a compra no site, posso trocar na loja física?",duvida_troca,duvida_troca
+posso parcelar no cartão?,intencao_compra,duvida_troca
+vocês vendem gift card?,intencao_compra,intencao_compra
+essa blusa cropped tem tamanho pequeno?,intencao_compra,duvida_compra
+,intencao_irrelevante,intencao_irrelevante
+"obrigada, bom restante de dia ",encerramento,encerramento
+"precisei sair correndo por um problema com minha filha, que ja esta bem! mas nem consegui me despedir! obrigada queridas pelo convite!!! ",encerramento,encerramento
+a embalagem estava molhada,reclamacao,reclamacao
+recebi produto usado,reclamacao,reclamacao
+Bom dia!! Ok Tks,encerramento,cumprimento
+Até agora está na mesma tela. 3 minutos rodando,reclamacao,reclamacao
+paguei frete caro e o prazo não foi cumprido,reclamacao,reclamacao
+preciso comprar ração pro gato,intencao_irrelevante,intencao_irrelevante
+gosto de suco de laranja,intencao_irrelevante,intencao_irrelevante
+tem previsão de reposição dessa calça?,duvida_compra,duvida_compra
+"agradeço demais, até mais ",encerramento,encerramento
+Onde comprar e como?,duvida_compra,duvida_compra
+gostaria de saber o valor dessa jaqueta de couro,intencao_compra,intencao_compra
+essa BLUSA ACINTURANTE tem no P?,duvida_compra,duvida_compra
+"obrigada meninas, foi ótimo ",encerramento,encerramento
+"obrigada, boa semana ",encerramento,encerramento
+"olá, tenho interesse em ser representante comercial da marca",pedido_parceria,pedido_parceria
+"amei a leveza do tecido, ótimo pro dia a dia",elogio,elogio
+"olá, fiz uma compra com vocês. tudo certo? oba! ",duvida_compra,encerramento
+"oi, a CAMISA VIAJANTE já foi lançada no G?",duvida_compra,duvida_compra
+queria vídeo mostrando como ajustar os botões dessa camisa,pedido_midia,pedido_midia
+Pode sim! Bom dia!,cumprimento,cumprimento
+essa loja é puro charme,elogio,duvida_compra
+Veja se foi,intencao_irrelevante,reclamacao
+a cor da peça é totalmente diferente da foto,reclamacao,reclamacao
+Bom dia! O tamanho não ficou bom,reclamacao,cumprimento
+Para vcs também!,encerramento,pedido_sugestao
+ body mybasic,intencao_irrelevante,duvida_compra
+"obrigada, até a próxima ",encerramento,encerramento
+"quero trocar, mas a etiqueta caiu da roupa, e agora?",duvida_troca,duvida_troca
+bom dia curadobia ,cumprimento,cumprimento
+essa RASTEIRA PAH vem em dourado?,duvida_compra,duvida_compra
+"oi, sou modelo e gostaria de participar das campanhas de vocês",pedido_parceria,pedido_parceria
+"Minha dúvida é que só tem tamanho 1 e 3. Eu seria um 2, imagino. Vão receber? A 1 tem 98cm de quadril, é isso?",duvida_compra,duvida_compra
+Deu certo! Obrigada,encerramento,encerramento
+"ótimo atendimento, obrigada ",encerramento,encerramento
+vcs podem indicar vestido básico para dia a dia?,pedido_sugestao,pedido_sugestao
+"olá, sou estudante de moda e gostaria de estagiar com vocês",pedido_parceria,pedido_parceria
+essa JAQUETA CHEGUEI fica boa para evento noturno?,pedido_sugestao,pedido_sugestao
+Toda grande! Até cai do corpo! Impossível usar. Preciso saber se tem possibilidade de troca?,duvida_troca,duvida_compra
+"boa noite meninas, obrigada ",encerramento,encerramento
+esse MACACÃO PRA FRENTEX é mais justo?,duvida_compra,duvida_compra
+"oi, pessoal, tudo bem? queria saber quando vcs vão ter novamente o brinco cleanzão olivve, por favor.",duvida_compra,duvida_compra
+a embalagem estava toda amassada,reclamacao,reclamacao
+adoro andar descalço em casa,intencao_irrelevante,intencao_irrelevante
+"ótimo, obrigada, até logo",encerramento,encerramento
+adoro sorvete,intencao_irrelevante,intencao_irrelevante
+a SANDÁLIA MINIMAL tem ajuste na tira?,duvida_compra,duvida_compra
+"oi, a BOLSA CLARONA cabe celular grande?",duvida_compra,duvida_compra
+"atendimento de excelência, parabéns",elogio,elogio
+quero levar esse casaco no tamanho G,intencao_compra,intencao_compra
+"oi, sou videomaker especializada em moda, vamos conversar sobre collab?",pedido_parceria,pedido_parceria
+"oi, a PANTALONA PAH tem tecido leve?",duvida_compra,duvida_compra
+hoje choveu bastante,intencao_irrelevante,intencao_irrelevante
+Oowww Bia!!! Infelizmente não vou conseguir!!! Vc é o máximo e tem me inspirado e ajudado muito!!! Grande beijo!!!,elogio,duvida_compra
+"oi curadobia, obrigada por tudo ",cumprimento,cumprimento
+"Oi Ana. Tudo bem, e você?",cumprimento,cumprimento
+"Olá, bom dia! Eu ainda não recebi os bodys, que estranho né? O prazo de entrega é esse mesmo?",duvida_compra,reclamacao
+posso trocar por crédito no site?,duvida_troca,duvida_troca
+esse vestido é forrado por dentro?,duvida_compra,intencao_compra
+Muito obrigada pelo retorno,encerramento,encerramento
+qual é o procedimento de devolução online?,duvida_troca,duvida_troca
+não tenho nada da paula ferber. a numeração é normal a forma?,duvida_compra,reclamacao
+"oi querida, boa noite! Passando pra avisar que já comprei a camisa, muito obrigada mesmo, amei demais e vou usar muito, tenho certeza. A calça eu não aguentei esperar e acabei comprando na I am Jean  falei com a loja e eles me enviaram uma malinha com peças incriveis.",intencao_compra,elogio
+alguém aí já foi ao teatro?,intencao_irrelevante,intencao_irrelevante
+"ola bia sou a daniela e gostaria de apresentar minha marca pra vc, a queens gate. minha sócia e eu já te acompanhamos tem um bom tempo e somos muito fãs!  a sua curadoria com seus ""neutros com tcharanz"" reforçou a vontade de apresentar o conceito da nossa marca pra vc. vamos completar 1 ano em agosto e adoraríamos um bate papo com vc pra contar nossa história e nossos planos.  moro em londres e minha sócia em sp e vou deixar meu whatsapp  pessoal por conta do fuso aqui e mando o link do nosso insta pra vc dar uma olhadinha  obrigada ! ",pedido_parceria,pedido_parceria
+"olá pessoal, como vão? meu nome é ana e trabalho junto com a bia paes de barros no curadobia.com.br    o curadobia é um marketplace que nasceu com o propósito de reunir em um só lugar peças que fazem toda a diferença no armário e ao mesmo tempo são fáceis de usar: os chamados neutros com tcharanz. acreditamos que a escudero & co super se conecta com essa proposta. com quem poderia conversar para falar mais sobre?   aguardo vocês!",pedido_parceria,pedido_parceria
+ola! muitíssimo obrigada ,cumprimento,encerramento
+minha encomenda sumiu no transporte,reclamacao,reclamacao
+tem como pagar no débito online?,intencao_compra,duvida_compra
+será que a CALÇA RELAX combina com salto alto?,pedido_sugestao,pedido_sugestao
+gosto de ver o nascer do sol,intencao_irrelevante,intencao_irrelevante
+vocês têm entrega expressa?,intencao_compra,intencao_compra
+"tchau gente, obrigada",encerramento,encerramento
+Não vai mesmo. Qq coisa garantam a 38 para mim até ajustarem o site rs.,intencao_compra,duvida_compra
+"oi, quero sugestão de blusa leve para verão",pedido_sugestao,pedido_sugestao
+obrigada pelo convite! adorei a minha sandalia nova! ,elogio,encerramento
+e a regata arrumadona? volta pro estoque?,intencao_compra,intencao_compra
+"olá, quanto tempo demora pra atualizar o status do pedido?",duvida_compra,duvida_compra
+a SAIA PROTAGONISTA tem no comprimento midi também?,duvida_compra,duvida_compra
+"oi, posso parcelar a compra no cartão?",duvida_compra,duvida_compra
+preciso levar o carro na oficina,intencao_irrelevante,intencao_irrelevante
+"se a peça veio com botão solto, trocam?",duvida_troca,duvida_troca
+como faço para devolver pelo correio?,duvida_troca,duvida_troca
+o tecido tem cheiro ruim,reclamacao,reclamacao
+"oi, quero uma sugestão de look para formatura à noite",pedido_sugestao,pedido_sugestao
+meu pedido não foi entregue até agora,reclamacao,reclamacao
+"oi, a BLUSA ACINTURANTE tem decote em V?",duvida_compra,duvida_compra
+a CALÇA TRANQUILONA é de cintura alta?,duvida_compra,intencao_compra
+Muito obrigada!,encerramento,encerramento
+"oi equipe querida, obrigada",cumprimento,cumprimento
+,intencao_irrelevante,intencao_irrelevante
+a entrega foi feita em endereço errado,reclamacao,reclamacao
+o casaco encolheu na primeira lavagem,reclamacao,reclamacao
+esse é o fechado,encerramento,intencao_compra
+essa RASTEIRA PAH é de couro legítimo?,duvida_compra,duvida_compra
+essa blusa encolhe depois de lavar?,duvida_compra,duvida_compra
+a embalagem do meu pedido chegou toda rasgada,reclamacao,reclamacao
+o pedido veio incompleto,reclamacao,reclamacao
+Bom dia! Tudo bom?,cumprimento,cumprimento
+a CAMISA DE PRESENÇA ficaria boa para evento de gala?,pedido_sugestao,pedido_sugestao
+"bom dia, a SAIA ÚNICA veste bem quem é baixinha?",duvida_compra,cumprimento
+essa SANDÁLIA WOW CARAMELO já está no 38?,duvida_compra,duvida_compra
+preciso arrumar minhas contas,intencao_irrelevante,intencao_irrelevante
+essa CALÇA FACINHA é skinny?,duvida_compra,duvida_compra
+"certo, tchau, obrigada",encerramento,encerramento
+"obrigada, até a próxima",encerramento,encerramento
+"obrigada pelo carinho, até logo",encerramento,encerramento
+qual seu time favorito?,intencao_irrelevante,duvida_compra
+será que a CAMISA RELAX funciona pra jantar de negócios?,pedido_sugestao,pedido_sugestao
+"oi curadobia, vcs são demais",cumprimento,cumprimento
+Muito obrigada Ana!  Acontece!,encerramento,encerramento
+"oi, o VESTIDO INVERNAL é midi?",duvida_compra,duvida_compra
+o tamanho que recebi não corresponde ao que pedi,reclamacao,reclamacao
+"Oi. Tudo bem, não gostei da calça. Como faço para devolver?",duvida_troca,duvida_troca
+Boa tarde. Poderiam informar quando o estorno será feito ?,duvida_troca,duvida_compra
+Sim!!,intencao_irrelevante,intencao_irrelevante
+alguém já viajou pra Paris?,intencao_irrelevante,intencao_irrelevante
+olá  algum cupom de desconto na primeira compra?,duvida_compra,duvida_compra
+"oi curadobia, obrigada pelo carinho",cumprimento,cumprimento
+"oi, sou produtora cultural e queria propor um projeto junto à Curadobia",pedido_parceria,pedido_parceria
+Muito obrigada,encerramento,encerramento
+alguém aí gosta de videogame?,intencao_irrelevante,intencao_irrelevante
+paguei caro e a qualidade não condiz,reclamacao,reclamacao
+"obrigada pela atenção, tchau ",encerramento,encerramento
+Oí bom dia! Como devo proceder?,duvida_compra,cumprimento
+fechado 3pm brasil ! ,encerramento,intencao_irrelevante
+"olá meninas, tudo bem? comprei a saia preta da d aura em outubro, precisei trocar (foram rapidíssimos), mas só hoje eu soube que não levaram a sacola com a peça a ser trocada (ficou este tempo todo na minha portaria). como faço? ",duvida_troca,duvida_troca
+Obgd pela atencao!,encerramento,intencao_irrelevante
+a peça tem cheiro forte de mofo,reclamacao,reclamacao
+essa JAQUETA BACANUDA tem no P?,duvida_compra,duvida_compra
+Não abre o site. Quando clico a partir do Instagram,reclamacao,reclamacao
+essa BLUSA ACINTURANTE tem decote quadrado?,duvida_compra,duvida_compra
+a entrega não foi feita no prazo,reclamacao,reclamacao
+"Oi, bom dia. Passando só para avisar que continuo sem conseguir comprar na plataforma de vcs. Dá erro de senha. Peço para enviar email fazer uma nova e esse e-mail nunca chega. Uma pena!!! Mas os emails de publicidade de vcs eu recebo.",reclamacao,pedido_parceria
+tem esse vestido no tamanho M?,intencao_compra,duvida_compra
+Oi. Tudo bem? Eu não recebi a confirmação dessa compra,reclamacao,reclamacao
+"obrigada, boa semana ",encerramento,encerramento
+"olá, tudo certinho?",cumprimento,cumprimento
+"bom dia, sou fotógrafa freelancer e quero propor um trabalho com vocês",pedido_parceria,pedido_parceria
+"oi, a CLUTCH RESORT vem em outras cores?",duvida_compra,duvida_compra
+oie mto obrigada pelo retorno,encerramento,encerramento
+Agora deu o pix,intencao_irrelevante,intencao_compra
+adoro…!,encerramento,intencao_irrelevante
+não consigo cancelar o pedido pelo aplicativo,reclamacao,reclamacao
+quero comprar esse vestido pra um casamento,intencao_compra,intencao_compra
+"oi, o BRACELETE LEVINHO é ajustável?",duvida_compra,duvida_compra
+Sim!!,intencao_irrelevante,intencao_irrelevante
+o reembolso é feito em crédito ou em dinheiro?,duvida_troca,duvida_troca
+Ah ok. Espero vc me falar da camisa então,duvida_compra,duvida_compra
+Ok,encerramento,encerramento
+essa BOLSA DIA E NOITE já voltou no site?,duvida_compra,duvida_compra
+Oi. Seria um vestido vinho. Tento o site e não consigo,reclamacao,reclamacao
+o produto chegou amassado e mal embalado,reclamacao,reclamacao
+como funciona a devolução de peças compradas no bazar?,duvida_troca,duvida_troca
+amei a dica de combinação de peças,elogio,elogio
+fui correr no parque,intencao_irrelevante,duvida_compra
+essa SAIA LEVISSIMA é boa para festa ao ar livre?,pedido_sugestao,duvida_compra
+"Eu que agradeço pelo evento, foi maravilhoso ver as peças ao vivo. Ai que alegria!!! Eu amei demais essa camisa",elogio,elogio
+boa noite ! haverá reposição da saia única preta no tamanho  1 ? ok obrigada,duvida_compra,encerramento
+Oi bom dia. Até o momento esse meu pedido nao foi postado. Qual o problema?,reclamacao,duvida_compra
+essa blusa é cropped ou comprida?,duvida_compra,duvida_compra
+vou checar as minhas medidas e volto com vcs obrigada pelo retorno macacão precisa  ser mais soltinho,encerramento,duvida_compra
+será que tem foto com outros ângulos dessa calça? queria ver melhor,pedido_midia,pedido_midia
+"obrigada meninas, até logo mais",encerramento,encerramento
+obrigada,encerramento,encerramento
+comprei a jaqueta ,encerramento,reclamacao
+"oi, preciso de sugestão de bolsa para usar no dia a dia",pedido_sugestao,pedido_sugestao
+"Olá! Enviando essa mensagem para confirmar minha presença no evento presencial do Curadobia dia 03/12/2024. Oi. Tudo bem?!? Você tem um grupo de Whats, onde postam as novidades",duvida_compra,duvida_compra
+já tô seguindo ,encerramento,intencao_irrelevante
+essa BOLSA CEO é adequada para evento de negócios?,pedido_sugestao,pedido_sugestao
+esqueci de carregar o notebook,intencao_irrelevante,intencao_irrelevante
+"oi, sou costureira e queria oferecer serviços para a Curadobia",pedido_parceria,pedido_parceria
+eu akbei comprando a P,intencao_irrelevante,duvida_troca
+obrigada! beijinhos,encerramento,encerramento
+a A CAMISA BRANCA está em estoque ainda?,duvida_compra,intencao_compra
+a CALÇA FRESQUINHA já está disponível em verde?,duvida_compra,duvida_compra
+"olá!! bom dia!! sou muito fã da bia, mas nunca comprei no curadoria. uma dúvida: como faço para escolher um tamanho com mais segurança? tem uma tabela de medidas para servir de referência? obrigada",duvida_compra,duvida_compra
+Deixo na portaria o pacote? Como funciona?,duvida_troca,duvida_compra
+"oi, gostaria de saber se aceitam vale-presente",duvida_compra,intencao_compra
+"oi, vcs me ajudam a escolher roupa para viagem internacional?",pedido_sugestao,pedido_sugestao
+vocês aceitam devolução de produto em liquidação?,duvida_troca,duvida_troca
+que vestido usar em noivado durante o dia?,pedido_sugestao,pedido_sugestao
+"parabéns, arrasaram na escolha das cores",elogio,elogio
+essa gladiadora!! qual o número? tem 37??,duvida_compra,duvida_compra
+vcs sugerem qual look para festa de empresa?,pedido_sugestao,pedido_sugestao
+consigo trocar a cor da peça?,duvida_troca,duvida_troca
+bom dia! ontem tive o prazer de conhecer vc ao vivo! eu estava no mil plantas!  vc e lindíssima! ,elogio,intencao_irrelevante
+tô com dor nas costas,intencao_irrelevante,intencao_irrelevante
+qual tamanho?,duvida_compra,duvida_compra
+maravilha ,elogio,encerramento
+comprei tamanho M e recebi P,reclamacao,reclamacao
+o TRICÔ ENFEITANTE tem gola V?,duvida_compra,duvida_compra
+o pedido chegou em endereço errado,reclamacao,reclamacao
+a peça não tem a qualidade mostrada no site,reclamacao,reclamacao
+quero esse vestido florido tamanho P,intencao_compra,intencao_compra
+o site está fora do ar e não consigo finalizar a compra,reclamacao,reclamacao
+"ainda não , super correria",intencao_irrelevante,reclamacao
+a peça não bate com a cor da foto,reclamacao,reclamacao
+não consigo usar o cupom de desconto,reclamacao,reclamacao
+"oi, sou fotógrafa de moda e queria propor uma collab com vocês",pedido_parceria,pedido_parceria
+Isso mesmo,encerramento,intencao_irrelevante
+"oi, vocês contratam criadores de conteúdo para Tiktok?",pedido_parceria,pedido_parceria
+adoro quando o céu fica laranja,intencao_irrelevante,intencao_irrelevante
+"quero fazer um pedido grande, vocês dão desconto?",intencao_compra,intencao_compra
+oii  o site curadobia está fora do ar?? fui visitar através dos link da bio e não funcionou ...   bjs,reclamacao,duvida_compra
+"oi, a BOLSA MOLONA já está disponível na cor preta?",duvida_compra,duvida_compra
+"oi, que look vcs indicam para usar em viagem de fim de semana?",pedido_sugestao,pedido_sugestao
+"obrigada, até a próxima vez",encerramento,encerramento
+essa jaqueta vem com forro?,intencao_compra,duvida_compra
+bom dia lindas ,cumprimento,cumprimento
+Olá Ana tudo bem??? qual o valor dele?,duvida_compra,cumprimento
+"agradeço o suporte, até breve ",encerramento,encerramento
+"se eu devolver, quando recebo o vale-compra?",duvida_troca,duvida_troca
+"até mais, obrigada ",encerramento,encerramento
+"devolvi ontem, quando recebo o crédito?",duvida_troca,intencao_irrelevante
+adoro sorvete de morango,intencao_irrelevante,intencao_irrelevante
+o vestido encolheu,reclamacao,reclamacao
+"oi, que vestido vcs indicam para evento corporativo?",pedido_sugestao,pedido_sugestao
+essa blusa azul tá disponível?,intencao_compra,intencao_compra
+"boa tarde! na página da regata podrinha cinza eu não consigo ver as medidas dos tamanhos acima do g, que são justamente o que visto. poderia me enviar essas medidas dos tamanhos gg e xgg, por favor?",duvida_compra,duvida_compra
+você é linda e de uma delicadeza admirável,cumprimento,elogio
+recebi calça com zíper quebrado,reclamacao,reclamacao
+vcs me sugerem uma calça mais elegante para jantar?,pedido_sugestao,pedido_sugestao
+posso trocar sem a nota fiscal?,duvida_troca,duvida_troca
+,intencao_irrelevante,intencao_irrelevante
+"achei engraçado um nome de produto na loja, só isso",intencao_irrelevante,intencao_irrelevante
+,intencao_irrelevante,intencao_irrelevante
+"oi, a CALÇA ACINTURANTE tem regulagem na cintura?",duvida_compra,duvida_compra
+preciso organizar meu quarto,intencao_irrelevante,intencao_irrelevante
+"certo, até breve ",encerramento,encerramento
+"se eu pedir troca, quanto tempo demora para chegar o novo produto?",duvida_troca,duvida_troca
+"a blusa ficou perfeita no corpo, amei",elogio,elogio
+essa camiseta é unissex?,intencao_compra,intencao_compra
+qual vestido é ideal para casamento à noite?,pedido_sugestao,pedido_sugestao
+"certo, fiquem bem meninas",encerramento,encerramento
+quanto custa essa calça de alfaiataria?,intencao_compra,intencao_compra
+Bom dia! Eu precisei segurar a malha um pouquinho aberta para que você possa visualizar o problema… Mas ela esta bem guardadinha num saquinho de pano para proteger. Guardei a NF.,reclamacao,pedido_sugestao
+quero saber se posso trocar por outro item em promoção,duvida_troca,duvida_troca
+"oi oi, como estão todas?",cumprimento,cumprimento
+gostaria de confirmar se meu pedido foi realizado,duvida_compra,duvida_compra
+Que maravilha Só dá pra comprar pelo site ? Não dá pra comprar por aqui?,duvida_compra,intencao_compra
+sou proprietária de loja online e quero incluir a Curadobia no catálogo,pedido_parceria,pedido_parceria
+essa CAMISA RELAX já está disponível em bege?,duvida_compra,duvida_compra
+O de cima - o bolso faca. Onde colocamos a mão,reclamacao,duvida_compra
+"obrigada, bom descanso ",encerramento,encerramento
+Blz. Obrigada.,encerramento,encerramento
+esse vestido acompanha cinto?,intencao_compra,intencao_compra
+como embalar a devolução sem a caixa original?,duvida_troca,duvida_troca
+adoro bolo de chocolate,intencao_irrelevante,intencao_irrelevante
+"tchau, até breve",encerramento,encerramento
+"Olá Gostei do vestido ""jantar no resort"". Tem mais informações?",duvida_compra,intencao_compra
+Ok. Aguardo,encerramento,encerramento
+alguém sabe como arrumar bicicleta?,intencao_irrelevante,intencao_irrelevante
+a peça desfiou no primeiro dia de uso,reclamacao,reclamacao
+cada vez que entro aqui me apaixono mais pelas peças,elogio,elogio
+essa SAIA LEVISSIMA tem regulagem?,duvida_compra,duvida_compra
+a BLUSA MINIMAL tem opção em malha fria?,duvida_compra,duvida_compra
+"oi, sou influenciadora micro e queria divulgar a Curadobia",pedido_parceria,pedido_parceria
+vcs sugerem qual look para usar em palestra profissional?,pedido_sugestao,pedido_sugestao
+"boa tarde! comprei a blusa pah , mas não consigo deixá-la parecida como da foto… acho que estou usando de forma errada… tem alguma tutorial de como vesti-la ? rs já tentei três vezes. será que pode ser o tamanho?",pedido_midia,pedido_midia
+posso devolver por qualquer agência dos correios?,duvida_troca,duvida_troca
+vocês têm política de devolução?,intencao_compra,duvida_troca
+Olaa boa tarde! Queria saber se o jeans clarão vai ter reposição ainda esse ano,intencao_compra,duvida_compra
+"Oi. Bom dia. Confesso que não voltei lá. Mas , já estou ciente das medidas. Te agradeço Voltarei lá com calma. Eu fiz uma aquisição da pantacourt branca. “P”.   Porém não entendi! Impossível visto 36,38. Para mim. Como proceder a troca. Fátima de Lourdes Modenese",duvida_troca,duvida_troca
+"oi, as compras são direto no site?",duvida_compra,duvida_compra
+"que profissionalismo, parabéns",elogio,elogio
+não recebi confirmação da compra,reclamacao,reclamacao
+como funciona a política de devolução da loja?,duvida_troca,duvida_troca
+há diferença entre troca por tamanho e devolução?,duvida_troca,duvida_troca
+"Oiii...vou tentar fechar no site. Se não conseguir, te falo aqui. ⚘",intencao_compra,intencao_compra
+"Olá ! Tudo bem? Fiz uma compra com vocês agora, porém o pagamento não foi processado. Como faço para realizar o pagamento? Pedido #989",duvida_compra,reclamacao
+"obrigada, fiquem com Deus",encerramento,encerramento
+vcs arrasam em cada lançamento,elogio,elogio
+alguém já fez trilha na montanha?,intencao_irrelevante,intencao_irrelevante
+poderia mostrar em vídeo como usar a alça removível da bolsa?,pedido_midia,pedido_midia
+,intencao_irrelevante,intencao_irrelevante
+essa calça é de cintura alta?,duvida_compra,intencao_compra
+"olá, vocês aceitam propostas de parcerias para eventos?",pedido_parceria,pedido_parceria
+essa calça tem elástico na cintura?,intencao_compra,intencao_compra
+adorei!!!! ,elogio,elogio
+"oi, o JEANS ANDA SOZINHO já voltou em estoque no 38?",duvida_compra,duvida_compra
+gostaria de comprar essa peça pelo WhatsApp,intencao_compra,intencao_compra
+"oi, quero dicas de blusas para usar no calor",pedido_sugestao,pedido_sugestao
+Muito obrigada,encerramento,encerramento
+Olá boa tarde. Acabei de descobrir a Curadobia e estou interessada em peças que ou não aparecem disponíveis ou estão com a grade incompleta. Haverá reposição das peças?,duvida_compra,duvida_compra
+comprei uma jaqueta e veio com costura soltando,reclamacao,reclamacao
+quero comprar esse moletom oversized,intencao_compra,intencao_compra
+Sim! O e-mail esta correto ,intencao_irrelevante,intencao_irrelevante
+"Sim, certinho.",encerramento,intencao_irrelevante
+"oi, o BRINCO PRONTÍSSIMA vem em par ou unitário?",duvida_compra,duvida_compra
+"oi, a CALÇA FRESQUINHA tem elástico na cintura?",duvida_compra,duvida_compra
+Eu adorei! Já confirmei a presença e já salvando o contato aqui! ,elogio,intencao_irrelevante
+"oi, sou designer gráfico e queria propor colaborações visuais",pedido_parceria,pedido_parceria
+Mais essa não é da curadoria??,duvida_compra,intencao_compra
+"oi, sou agência de casting, queria oferecer modelos para campanhas",pedido_parceria,pedido_parceria
+"quero trocar o número do sapato, ficou pequeno",duvida_troca,duvida_troca
+Olá! Boa tarde! Me chamo Cintya.,cumprimento,cumprimento
+"oi, a BLUSA PHYNA já foi reposta no site?",duvida_compra,duvida_compra
+a calça ficou sobrando muito atrás.,reclamacao,elogio
+teria alguma foto de cliente usando esse vestido? queria ver referência,pedido_midia,pedido_midia
+"obrigada, fiquem bem ",encerramento,encerramento
+o pedido veio incompleto,reclamacao,reclamacao
+"vcs sempre com novidades lindas, difícil resistir",elogio,elogio
+"oi, qual o tempo médio para receber em SP capital?",duvida_compra,duvida_compra
+"certo, até logo mais",encerramento,encerramento
+muito obrigada pelos esclarecimentos,encerramento,encerramento
+essa saia ficou perfeita no corpo,elogio,duvida_compra
+comprei um vestido midi e recebi curto,reclamacao,reclamacao
+Compro pelo site ou pode ser por aqui?,duvida_compra,duvida_compra
+esse moletom é de tecido grosso?,intencao_compra,intencao_compra
+"olá, adoro acompanhar o trabalho de vcs",cumprimento,cumprimento
+quero comprar esse kit esportivo,intencao_compra,intencao_compra
+Bom dia. fiz dois pedidos,duvida_compra,intencao_irrelevante
+"oi, a SAIA ANO TODO vem em jeans também?",duvida_compra,duvida_compra
+Queria muito participar mas não consigo nesse dia! Espero que tenham mais encontros como esse!!,intencao_irrelevante,intencao_compra
+"tchau, obrigada por tudo",encerramento,encerramento
+"de  todo modo , agradeço por perguntar tudo bem não vou trocar , vou tentar reduzir o gancho",encerramento,encerramento
+tem esse modelo em tamanho infantil também?,intencao_compra,duvida_compra
+a SAIA BACANUDA ficaria legal para usar no escritório?,pedido_sugestao,pedido_sugestao
+gosto de fotografia,intencao_irrelevante,intencao_irrelevante
+"parabéns, atendimento super humano",elogio,elogio
+Boa noite,cumprimento,cumprimento
+"oi, quero sugestão de look para festa surpresa",pedido_sugestao,pedido_sugestao
+"oi, o que usar para um jantar romântico?",pedido_sugestao,pedido_sugestao
+"oi, a BLUSA MODERNOSA já foi reposta no tamanho M?",duvida_compra,duvida_compra
+"oi oi, como estão hoje?",cumprimento,cumprimento
+qual vestido de vcs combina para viagem ao Caribe?,pedido_sugestao,pedido_sugestao
+essa PANTALONA PAH dá certo pra um coquetel?,pedido_sugestao,duvida_compra
+"Bom dia Ana! Perfeito, muito obrigada ",encerramento,cumprimento
+vcs sugerem um look romântico para aniversário de namoro?,pedido_sugestao,pedido_sugestao
+Ok.,encerramento,encerramento
+Olá bom dia! Como vai?,cumprimento,cumprimento
+comprei duas camisas e só chegou uma,reclamacao,reclamacao
+Tudo. A calça marrom que comprei por acaso tem pp?,duvida_compra,intencao_compra
+essa BLUSA FELIZONA está em quais cores?,duvida_compra,duvida_compra
+"oi, me indiquem um look mais romântico",pedido_sugestao,pedido_sugestao
+muito obrigada!! tenham um bom fim de semana!,encerramento,encerramento
+qual vestido vcs indicam para chá de bebê?,pedido_sugestao,pedido_sugestao
+"oi, queria propor parceria para divulgação da coleção nova",pedido_parceria,pedido_parceria
+"oi, vocês fazem parcerias para lançamentos de coleção?",pedido_parceria,pedido_parceria
+oi eu não recebi a confirmação dessa compra,reclamacao,reclamacao
+essa sandália é confortável pra usar no dia a dia?,intencao_compra,pedido_sugestao
+"se não tiver o tamanho certo, vocês devolvem o dinheiro?",duvida_troca,duvida_troca
+"já fiz o pedido de troca, quando recebo o código de postagem?",duvida_troca,duvida_troca
+"obrigada, até logo sempre",encerramento,encerramento
+"oi, vcs sugerem qual vestido para casamento civil?",pedido_sugestao,pedido_sugestao
+esqueci o casaco em casa,intencao_irrelevante,intencao_irrelevante
+Nitidamente está tendo falha do serviço de coleta… Muito obg!,reclamacao,encerramento
+"oi, vcs sugerem qual look para jantar de negócios?",pedido_sugestao,pedido_sugestao
+"quero pagar à vista, como faço?",intencao_compra,intencao_compra
+"me ajuda, não sei como usar essa blusa! tem vídeo de demonstração?",pedido_midia,pedido_midia
+"deixa eu tirar outra dúvida, vc faz consultoria de imagem/estilo tb? se sim, como funciona?",duvida_compra,duvida_compra
+o TRICOT GLAM é bem brilhante ou discreto?,duvida_compra,duvida_compra
+quero sugestão de saia leve para verão,pedido_sugestao,pedido_sugestao
+"Recebi mensagem da marca. Vou te passar minha resposta. Olá, Patrícia. Tudo bem? Jess da D-AURA aqui! Recebemos um solicitação de troca/devolução da Curadobia, sobre a peça comprada conosco. Por favor, poderia nos dar maiores informações e fotos do defeito? ",duvida_troca,duvida_troca
+"Bom dia. estou com dificuldade para concluir uma compra. Tentei ontem e no final aparece erro no sistema, tentei hoje novamente e apareceu a mesma mensagem.",duvida_compra,reclamacao
+Oi. Eu não. Vamos prosseguir com a devolução do $,duvida_troca,duvida_troca
+essa BLUSA PAH tem versão em regata?,duvida_compra,duvida_compra
+esse TRICOT GOLONA é gola alta?,duvida_compra,duvida_compra
+"oi equipe curadobia, tudo certo?",cumprimento,cumprimento
+"o vestido veio com defeito, posso pedir substituição?",duvida_troca,duvida_troca
+"oi, o VESTIDO INVERNAL já foi lançado em off white?",duvida_compra,duvida_compra
+essa CALÇA DIFERENTEX tem modelagem mais reta?,duvida_compra,duvida_compra
+preciso arrumar meu armário,intencao_irrelevante,intencao_irrelevante
+vocês têm esse modelo em estoque ainda?,intencao_compra,intencao_compra
+hoje a rua tá bem movimentada,intencao_irrelevante,intencao_irrelevante
+recebi uma peça com defeito grave,reclamacao,reclamacao
+"oi ana, obrigada pela resposta!",encerramento,encerramento
+posso trocar por outro item que ainda não chegou no estoque?,duvida_troca,duvida_troca
+Obrigada pelo retorno!!,encerramento,encerramento
+essa BLUSA NA ESTICA já voltou no site?,duvida_compra,duvida_compra
+a peça não corresponde ao modelo do site,reclamacao,reclamacao
+é possível trocar uma peça sem etiqueta?,duvida_troca,duvida_troca
+vcs podem indicar calça para look casual chic?,pedido_sugestao,pedido_sugestao
+essa JAQUETA CHEGUEI tem zíper lateral?,duvida_compra,duvida_compra
+"se a peça veio manchada, o que faço para trocar?",duvida_troca,duvida_troca
+Obrigada! Hoje não conseguirei enviar mas farei isso na segunda-feira de manhã sem falta,encerramento,intencao_irrelevante
+Fiz duas compras nesse final de semana. Aguardo as datas de envio,duvida_compra,encerramento
+quero comprar mas preciso saber se ela calça certinho o número do calço o número 35. devo comprar o mesmo?,duvida_compra,intencao_compra
+a BLUSA MODERNETY é mais justa ou soltinha?,duvida_compra,duvida_compra
+até agora nada!,reclamacao,reclamacao
+adoro bolo de fubá,intencao_irrelevante,intencao_irrelevante
+"olá, eu encontro as medidas no site?",duvida_compra,duvida_compra
+"obrigada, até semana que vem",encerramento,encerramento
+bom dia lindas! obrigada ,cumprimento,cumprimento
+"oi, o VESTIDO FLUIDÃO está em estoque ainda?",duvida_compra,duvida_compra
+essa CALÇA TECH é skinny ou flare?,duvida_compra,duvida_compra
+"olá! bom dia!  me chamo anelisa e gostaria de confirmar se meu pedido foi realizado. não sei se esse é o canal mais adequado para essa solicitação, mas como não achei no site um campo para falar com vocês, decidi vir aqui.  muito obrigada desde já! ",duvida_compra,duvida_compra
+oi curadobia  adoro vocês,cumprimento,cumprimento
+fiquei apaixonada por essa saia midi ,elogio,elogio
+"Oi. Bom dia. Confesso que não voltei lá. Mas , já estou ciente das medidas. Te agradeço Voltarei lá com calma.",encerramento,duvida_compra
+Oie,cumprimento,cumprimento
+"bom dia, que a semana de vocês seja ótima",cumprimento,cumprimento
+"oi, quero uma sugestão de roupa para happy hour",pedido_sugestao,pedido_sugestao
+Mary Risso entrou em contato comigo,intencao_irrelevante,reclamacao
+a saia que recebi é diferente da descrição,reclamacao,reclamacao
+não tem mais numeração 37,duvida_compra,intencao_compra
+há algum custo adicional na troca?,duvida_troca,duvida_troca
+essa CAMISA VIAJANTE já está em estoque no M?,duvida_compra,duvida_compra
+não recebi nota fiscal,reclamacao,reclamacao
+"gostei do conjunto, mas não vi no site",intencao_compra,duvida_compra
+" linda calça, qual é a marca?",duvida_compra,elogio
+esqueci a senha do wi-fi,intencao_irrelevante,intencao_irrelevante
+"oi lindas, tudo certo com vcs?",cumprimento,cumprimento
+como solicitar troca em caso de produto com defeito?,duvida_troca,duvida_troca
+foi muito legal eu adorei !! ja usei minha saia hj  vamos pensar no q podemos fazer juntas,elogio,reclamacao
+"obrigada, foi maravilhoso",encerramento,encerramento
+"infelizmente,  gosto mto do trabalho da bia… mas assim inviabiliza!",reclamacao,intencao_irrelevante
+essa saia está disponível no tamanho P?,intencao_compra,duvida_compra
+linda gladiadora!,elogio,elogio
+esse casaco esquenta bem no inverno?,duvida_compra,duvida_compra
+o tecido veio com furos,reclamacao,reclamacao
+já vi e amei!! esperando a virada do cartao pra perder os juízo!,intencao_compra,elogio
+"Bom dia, foi engano. Seria uma só. Obrigada pela atenção",intencao_irrelevante,encerramento
+onde posso comprar?,duvida_compra,intencao_compra
+o vestido tem defeito na barra,reclamacao,reclamacao
+"amei conhecer vcs, super simpáticos",elogio,elogio
+"atendimento nota mil, vcs são incríveis",elogio,elogio
+esse vestido tem bolsos laterais?,intencao_compra,intencao_compra
+Vou fazer de novo. Me manda o pix. Mais fácil,intencao_compra,duvida_compra
+"obrigada, adorei o contato",encerramento,encerramento
+boa tarde!! fiz um pedido de uma blusa brilhei no dia 13/01. não recebi nenhum e-mail de confirmação. será que está tudo certo? meu nome é cristiane rocha loures brenner.,duvida_compra,reclamacao
+"tchau curadobia, obrigada",encerramento,encerramento
+recebi uma peça com mau cheiro,reclamacao,reclamacao
+essa BLUSA MODERNETY tem gola alta?,duvida_compra,duvida_compra
+vcs têm um jeitinho especial de conquistar clientes,elogio,elogio
+a embalagem veio aberta,reclamacao,reclamacao
+meu celular travou,intencao_irrelevante,intencao_irrelevante
+quero finalizar a compra dessa jaqueta preta,intencao_compra,intencao_compra
+"oi, qual o valor mínimo para parcelar sem juros?",duvida_compra,duvida_compra
+Olá tudo bem? Entrou um happy-hour para a comemoração de aniversário de uma amiga querida e não vou conseguir participar…lamentando muito aqui o conflito de horários,intencao_irrelevante,encerramento
+"Isso, compro no site ? Minha dúvida è se fica bem no tornozelo. Justinha. ? Quero a 38. Posso comprar aqui?",duvida_compra,intencao_compra
+esse vestido está disponível em loja física também?,duvida_compra,intencao_compra
+o atendimento do chat foi grosseiro,reclamacao,reclamacao
+comprei no cartão e me cobraram duas vezes,reclamacao,reclamacao
+quero saber se ainda tem estoque do moletom,intencao_compra,intencao_compra
+bom dia! tem vídeo mostrando como regular a alça desse macacão?,pedido_midia,pedido_midia
+a blusa que comprei é transparente,reclamacao,reclamacao
+"oi, o TRICOT GLAM tem opção sem brilho?",duvida_compra,duvida_compra
+Claro!!,intencao_irrelevante,intencao_irrelevante
+gostaria de fechar um pedido com 3 camisas,intencao_compra,intencao_compra
+de onde é a sandália linda?,duvida_compra,duvida_compra
+Boa tarde! Eu queria devolver a jaqueta. Não ficou como imaginei.,duvida_troca,duvida_troca
+"oi, sou fotógrafa de retratos e queria colaborar com a marca",pedido_parceria,pedido_parceria
+não consigo acessar minha conta para ver histórico,reclamacao,reclamacao
+minha encomenda foi enviada para o endereço errado,reclamacao,reclamacao
+"quero duas camisetas iguais, tamanho G",intencao_compra,intencao_compra
+quero saber se trocam roupas íntimas também,duvida_troca,duvida_troca
+a BLUSA GALERISTA já voltou no estoque G?,duvida_compra,duvida_compra
+"olá, tenho interesse em representar a marca no sul do Brasil",pedido_parceria,pedido_parceria
+Podemos falar por aqui? Preciso de um presente para o almoço. Posso mandar buscar em algum local da região dos jardins. É possível organizar uma compra expressa assim?  Posso me ajustar às possibilidades de itens,duvida_compra,duvida_compra
+,intencao_irrelevante,intencao_irrelevante
+"boa tarde! comprei a blusa, mas não consigo deixar igual à foto… tem algum vídeo de como vestir?",pedido_midia,pedido_midia
+tem limite de vezes que posso solicitar troca?,duvida_troca,duvida_troca
+me indicam qual saia usar em casamento na praia?,pedido_sugestao,pedido_sugestao
+"Bom dia, Ana! o pedido Pedido #850 queria trocar, o tamanho não ficou bom",duvida_troca,duvida_troca
+ola! fiz uma compra de um casaco com vcs e não vestiu bem. gostaria de trocar por uma calça fresquinha tamanho m. alguém poderia entrar em contato comigo por e-mail ou whatsapp? o site de vcs parece que está com problemas. não funciona direito não.  muito obrigada!,duvida_troca,reclamacao
+vcs podem indicar looks monocromáticos claros?,pedido_sugestao,pedido_sugestao
+"Oi, obrigada pelo retorno! Gostei da calça diferentona, acho q era esse o nome, pra 40, que tamanho indica, por favor?",duvida_compra,duvida_compra
+"parabéns pela organização do evento, impecável",elogio,elogio
+"o produto veio diferente do anunciado, posso devolver?",duvida_troca,duvida_troca
+me indicam uma calça elegante para escritório?,pedido_sugestao,pedido_sugestao
+"oi, qual saia vcs indicam para encontro romântico?",pedido_sugestao,pedido_sugestao
+recebi produto de qualidade ruim,reclamacao,reclamacao
+adoro karaokê,intencao_irrelevante,intencao_irrelevante
+"oi curadobia, vcs são incríveis ",cumprimento,cumprimento
+Obrigada,encerramento,encerramento
+"sempre saio feliz daqui, adoro a energia da loja",elogio,intencao_irrelevante

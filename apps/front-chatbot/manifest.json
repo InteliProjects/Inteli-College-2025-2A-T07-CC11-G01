@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Chatbot Widget",
+  "version": "1.0",
+  "description": "Adiciona um chatbot flutuante em qualquer site.",
+  "permissions": ["activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["chatbot.html"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

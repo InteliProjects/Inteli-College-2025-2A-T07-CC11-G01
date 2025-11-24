@@ -1,0 +1,3 @@
+cliente_id,canal,telefone,user_ig,estilo,medidas
+1,instagram,+55 11 99999-0000,@bia,"alfaiataria casual, cores neutras, acessórios de impacto","{'busto_cm': 90, 'cintura_cm': 76, 'quadril_cm': 96, 'altura_cm': 172}"
+2,whatsapp,+55 21 98888-0000,@flo,"básico chic, jeans confortável, bolsas estruturadas","{'busto_cm': 93, 'cintura_cm': 78, 'quadril_cm': 98, 'altura_cm': 168}"

@@ -1,0 +1,140 @@
+metadata:
+  version: '1.0'
+  idioma: pt-BR
+  descricao: Fluxos conversacionais para o chatbot B.IA da Curadobia
+intencoes:
+  cumprimento:
+    id: cumprimento
+  duvida_compra:
+    id: duvida_compra
+  encerramento:
+    id: encerramento
+  feedback_positivo:
+    id: feedback_positivo
+  intencao_compra:
+    id: intencao_compra
+  intencao_irrelevante:
+    id: intencao_irrelevante
+  pedido_midia:
+    id: pedido_midia
+  pedido_parceria:
+    id: pedido_parceria
+  pedido_sugestao:
+    id: pedido_sugestao
+  reclamacao:
+    id: reclamacao
+fluxos:
+  saudacao:
+    estado: saudacao
+    aliases:
+    - cumprimento
+    resposta_padrao: olá sou a B.IA, assistente da Curadobia. como posso te ajudar?
+    prox_acao: identificar_intencao
+  identificar_intencao:
+    estado: identificar_intencao
+    acao_final: classificar_intencao
+    mapeamento:
+      pedido_sugestao: pedido_sugestao
+      duvida_compra: duvida_compra
+      intencao_compra: intencao_compra
+      reclamacao: reclamacao
+      pedido_parceria: pedido_parceria
+      pedido_midia: pedido_midia
+      feedback_positivo: feedback_positivo
+      encerramento: encerrar
+      intencao_irrelevante: pedir_esclarecimento
+  pedido_sugestao:
+    estado: pedido_sugestao
+    slots_obrigatorios:
+    - produto
+    slots_opcionais:
+    - ocasiao
+    - estilo_preferido
+    - faixa_preco
+    perguntas_slots:
+      produto: Qual produto te interessa?
+      ocasiao: 'É para alguma ocasião específica (ex.: trabalho, festa, entrevista)?'
+      estilo_preferido: 'Você prefere algum estilo (ex.: casual, elegante, esportivo)?'
+      faixa_preco: Tem alguma faixa de preço em mente?
+    acao_final: consultar_catalogo
+    fallback: fallback_inteligente
+    prox_acao: fornece_info
+  intencao_compra:
+    estado: intencao_compra
+    descricao: Usuária demonstra intenção direta de comprar um item específico
+    slots_obrigatorios:
+    - produto
+    perguntas_slots:
+      produto: De qual produto você precisa? Posso verificar disponibilidade e opções.
+    acao_final: consultar_catalogo
+    fallback: fallback_inteligente
+    prox_acao: fornece_info
+  duvida_compra:
+    estado: duvida_compra
+    slots_obrigatorios:
+    - topico
+    perguntas_slots:
+      topico: Sobre qual assunto é sua dúvida? (frete, troca/devolução, entrega, pagamento,
+        tamanho)
+    acao_final: consultar_base
+    prox_acao: fornece_info
+  reclamacao:
+    estado: reclamacao
+    slots_obrigatorios:
+    - tipo
+    - descricao
+    perguntas_slots:
+      tipo: Qual é o tipo da reclamação? (tamanho, defeito, atraso, outro)
+      descricao: Pode descrever o ocorrido brevemente?
+    acao_final: abrir_chamado
+    prox_acao: fornece_info
+  pedido_parceria:
+    estado: pedido_parceria
+    slots_obrigatorios:
+    - nome
+    - empresa
+    - email
+    perguntas_slots:
+      nome: Qual é o seu nome?
+      empresa: Qual empresa você representa?
+      email: Qual é o seu e-mail para contato?
+    acao_final: encaminhar_time_parcerias
+    prox_acao: encerrar
+  pedido_midia:
+    estado: pedido_midia
+    slots_obrigatorios:
+    - tipo
+    - contato
+    perguntas_slots:
+      tipo: Você é imprensa, blog ou criador de conteúdo?
+      contato: Pode informar um e-mail/telefone para contato?
+    acao_final: encaminhar_marketing
+    prox_acao: encerrar
+  feedback_positivo:
+    estado: feedback_positivo
+    resposta_padrao: Que bom saber! Obrigada pelo feedback 💜
+    prox_acao: encerrar_ou_recomendar
+  pedir_esclarecimento:
+    estado: pedir_esclarecimento
+    resposta_padrao: Não entendi muito bem. Pode explicar melhor o que você precisa?
+    prox_acao: identificar_intencao
+  fornece_info:
+    estado: fornece_info
+    slots_obrigatorios: []
+    acao_final: exibir_resultado
+    prox_acao: encerrar_ou_recomendar
+  fallback_inteligente:
+    estado: fallback_inteligente
+    condicao_entrada: resultado_vazio_ou_pouco_relevante
+    resposta_padrao: 'Não encontrei exatamente isso, mas encontrei opções relacionadas:
+      {{produtos_relacionados}}'
+    prox_acao: encerrar_ou_recomendar
+  encerrar_ou_recomendar:
+    estado: encerrar_ou_recomendar
+    pergunta: Posso te ajudar com mais alguma coisa?
+    opcoes:
+      sim: pedido_sugestao
+      nao: encerrar
+  encerrar:
+    estado: encerramento
+    resposta_padrao: Obrigada pela conversa! Se precisar, é só chamar.

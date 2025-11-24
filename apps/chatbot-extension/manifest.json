@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Digital Stylist Chat",
+  "version": "1.0.0",
+  "description": "Widget de chat para sua Digital Stylist",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "action": {
+    "default_title": "Ativar Digital Stylist Chat"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

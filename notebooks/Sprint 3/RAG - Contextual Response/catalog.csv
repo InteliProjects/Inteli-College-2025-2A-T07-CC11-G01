@@ -1,0 +1,13 @@
+SKU,marca,variacao,tamanhos_disponiveis,preco,quantidade_disponivel,parceiro,tags
+MB006005GG,MyBasic,A CAMISA BRANCA,"PP,P,M,G,GG",749.9,8,MyBasic Flagship,"camisa,branca,alfaiataria,ampla"
+MBV-TRCH-GRN,Curadobia,Trench Fácil Verde,"P,M,G",1299.0,5,Parceiro Alfa,"trench,casaco,verde,inverno,leve"
+GM-BAG-PRETA,Guarda Mundo,Bolsa Anda Sozinha Preta,U,890.0,3,Guarda Mundo,"bolsa,preta,estruturada,fecho"
+EU-BASICA,EU?!,Blusa Básica,"PP,P,M,G,GG",189.0,12,Parceiro Beta,"blusa,algodao,basica"
+SKT-ALONG,Curadobia,Saia Alongadora,"P,M,G",420.0,7,Parceiro Beta,"saia,alongadora,preta,tecido-nao-amassa"
+SKT-TECH,Curadobia,Saia Tech,"P,M,G",470.0,6,Parceiro Beta,"saia,tech,utilitario,justa"
+SKT-OBV,Curadobia,Saia Do Óbvio,"P,M,G",510.0,4,Parceiro Beta,"saia,grafica,preto-branco"
+SHRT-JEANS-MOL,Curadobia,Camisa Jeans Molinha,"P,M,G,GG",379.0,5,Parceiro Gama,"camisa,jeans,molinha,conforto"
+TOP-SM-SUMMER,Curadobia,Camisa Sem Manga (alfaiataria leve),"P,M,G",339.0,5,Parceiro Gama,"camisa,sem-manga,verao,alfaiataria"
+AC-BRINCO-PWR,Curadobia,Brinco Prontíssima,U,259.0,10,Parceiro Acessórios,"acessorio,brinco,power"
+AC-CHOKER-SOFT,Curadobia,Choker Maleável,U,199.0,9,Parceiro Acessórios,"acessorio,choker,conforto"
+AC-BRACE-PWR,Curadobia,Bracelete Poderosão,U,219.0,8,Parceiro Acessórios,"acessorio,bracelete,impacto"
